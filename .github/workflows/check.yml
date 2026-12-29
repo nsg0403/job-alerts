@@ -1,0 +1,31 @@
+name: Check career pages
+
+on:
+  schedule:
+    - cron: "0,30 * * * *"  # every 30 minutes
+  workflow_dispatch:          # adds a "Run workflow" button
+
+permissions:
+  contents: write   # save seen.json
+  issues: write     # send alerts
+
+concurrency:
+  group: career-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check career pages
+        run: python3 check_careers.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save what has been seen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json
+          git diff --cached --quiet || (git commit -m "Update seen jobs" && git pull --rebase && git push)
