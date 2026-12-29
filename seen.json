@@ -1,59 +1,51 @@
 {
 "checked": {
-"ef:career.mlp.com/mlp.com": "2026-12-29T02:15:43.042881+00:00",
-"ef:careers.qualcomm.com/qualcomm.com": "2026-12-29T02:15:43.042881+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2026-12-29T02:15:43.042881+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-29T02:15:43.042881+00:00",
-"site:microsoft": "2026-12-29T02:15:43.042881+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:career.mlp.com/mlp.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:careers.qualcomm.com/qualcomm.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-29T09:19:45.232507+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2026-12-29T09:19:45.232507+00:00",
+"site:microsoft": "2026-12-29T09:19:45.232507+00:00",
+"wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
+"wd:accenture.wd103/AvanadeCareers": "2026-12-29T09:19:45.232507+00:00",
+"wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
+"wd:aero.wd5/external": "2026-12-29T09:19:45.232507+00:00",
 "wd:aimco.wd10/AIMCoCareers": "2026-12-29T01:52:25.762785+00:00",
 "wd:alliedsolutions.wd501/Allied_External": "2026-12-29T01:52:25.762785+00:00",
 "wd:alteryx.wd108/AlteryxCareers": "2026-12-29T01:52:25.762785+00:00",
 "wd:ambarella.wd108/ambarella": "2026-12-29T01:52:25.762785+00:00",
 "wd:arrow.wd1/AC": "2026-12-29T02:15:43.042881+00:00",
-"wd:capitalone.wd12/Capital_One": "2026-12-29T02:15:43.042881+00:00",
-"wd:crowe.wd12/external_careers": "2026-12-29T02:15:43.042881+00:00",
-"wd:expedia.wd108/search": "2026-12-29T02:15:43.042881+00:00",
+"wd:arrowstreetcapital.wd5/Campus_Careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:autodesk.wd1/Ext": "2026-12-29T09:19:45.232507+00:00",
+"wd:autodesk.wd1/uni": "2026-12-29T09:19:45.232507+00:00",
+"wd:badgermeter.wd5/US_CareerSite": "2026-12-29T09:19:45.232507+00:00",
+"wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
+"wd:capitalone.wd12/Capital_One": "2026-12-29T09:19:45.232507+00:00",
+"wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:crowe.wd12/external_careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:expedia.wd108/search": "2026-12-29T09:19:45.232507+00:00",
+"wd:kla.wd1/Search": "2026-12-29T09:19:45.232507+00:00",
 "wd:kohls.wd504/kohlscareers": "2026-12-29T01:52:25.762785+00:00",
-"wd:mutualofomaha.wd108/External": "2026-12-29T02:15:43.042881+00:00",
-"wd:my7elevenhr.wd12/Careers": "2026-12-29T02:15:43.042881+00:00",
-"wd:postman.wd108/careers": "2026-12-29T02:15:43.042881+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2026-12-29T02:15:43.042881+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2026-12-29T02:15:43.042881+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-29T02:15:43.042881+00:00",
+"wd:mutualofomaha.wd108/External": "2026-12-29T09:19:45.232507+00:00",
+"wd:my7elevenhr.wd12/Careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:postman.wd108/careers": "2026-12-29T09:19:45.232507+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2026-12-29T09:19:45.232507+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2026-12-29T09:19:45.232507+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-29T09:19:45.232507+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
-"wd:zebra.wd501/Zebra_careers": "2026-12-29T02:15:43.042881+00:00"
+"wd:zebra.wd501/Zebra_careers": "2026-12-29T09:19:45.232507+00:00"
 },
 "failing": {
-"wd:accenture.wd103/AvanadeCareers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:adobe.wd5/external_experienced": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:aero.wd5/external": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:arrowstreetcapital.wd5/Campus_Careers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
+"wd:arrow.wd1/AC": {
+"since": "2026-12-29T09:19:45.232507+00:00",
 "told": false
 },
 "wd:asml.wd3/asmlext1": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:autodesk.wd1/Ext": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:autodesk.wd1/uni": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:badgermeter.wd5/US_CareerSite": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": false
 },
@@ -77,23 +69,11 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": false
 },
-"wd:broadcom.wd1/External_Career": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
 "wd:cibc.wd3/campus": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": false
 },
 "wd:cibc.wd3/search": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:cisco.wd5/cisco_careers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:cohesity.wd5/Cohesity_Careers": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": false
 },
@@ -182,10 +162,6 @@
 "told": false
 },
 "wd:jj.wd5/JJ": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": false
-},
-"wd:kla.wd1/Search": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": false
 },
@@ -366,8 +342,9 @@
 "told": false
 }
 },
-"others_checked": "2026-12-29T01:38:33.958932+00:00",
+"others_checked": "2026-12-29T09:19:45.232507+00:00",
 "partial": [
+"wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC"
 ],
 "seen": {
@@ -930,7 +907,8 @@
 "as:rescale": [
 "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
 "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
-"https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"
+"https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+"https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a"
 ],
 "as:retell-ai": [],
 "as:revel": [],
@@ -1149,11 +1127,14 @@
 "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/215931"
 ],
 "av:jobs.siemens.com/en_US/externaljobs/SearchJobs/intern": [
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/530519",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/530520",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530521",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531443",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/532559",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532917",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534145"
@@ -3647,6 +3628,7 @@
 "02b228d7-257e-4d63-bd5a-fda0fb6721d9",
 "02d03a35-81c6-4a32-9ceb-7c300460172c",
 "03443f37-7b10-4753-8828-2d9bcc2e4f2d",
+"03521295-7327-4cf4-af94-a4f3e34c39bd",
 "035ac587-eb2d-4ca1-9cef-93d8c9915e60",
 "0374a350-4e7d-433a-9ef1-aebba170cd78",
 "03a66c74-ca77-4c26-9764-64d30deddd8d",
@@ -4130,6 +4112,7 @@
 "3df2980e-71c4-4513-8796-afe84af6cd44",
 "3e05e549-7a06-4996-8d70-3363823e6306",
 "3e77768e-b247-414d-a0e3-560a2ebfd0dc",
+"3e7a7414-9d7b-4582-b8bc-7c7c10a648e8",
 "3e8f3f7d-05af-48ae-b9a3-3c72437bfeb2",
 "3edc5e21-35f7-419a-8ef4-44a8b56a1f14",
 "3ee795ff-b05b-432d-8e45-cb0a6fc7a356",
@@ -4348,6 +4331,7 @@
 "5cb47a8c-b22d-46e1-9558-2b72d5af95f7",
 "5ce9c593-fde2-41d7-8e07-59d18b7ecd16",
 "5ced08e8-ae2b-4f27-8008-44fbb38c7067",
+"5cf07bb4-641f-427b-827f-38999b65665f",
 "5d1f60d5-0d9a-4f1d-984a-1e8993887ef9",
 "5d8546fc-8669-48df-859f-81535edfea96",
 "5d9ea9a0-39f2-4271-96c5-947d09cfc14a",
@@ -4628,6 +4612,7 @@
 "7d4ceaa9-919e-40d5-846c-b25573d10d40",
 "7d55dacd-7e92-4549-9b45-a71fc113224a",
 "7d6562a8-d601-4168-aeb8-aca66ee1af7f",
+"7d66eb07-28cb-404c-8f35-8ede45e6b19b",
 "7d6fd8f6-0a9d-4da3-8e6c-c3b62bb7ed3c",
 "7d81146c-605d-41cc-916b-b8b37f5a1e03",
 "7d8824aa-c173-4f50-ac88-47355bfd5cc5",
@@ -4804,6 +4789,7 @@
 "90d6dfbc-2504-4b10-bc4f-c132ebc1a623",
 "910c7624-1d11-48c0-a8cb-70a8ded99846",
 "910d04b3-523b-47e5-a28d-147d629a9cbc",
+"91250bc8-af87-435a-84c5-cfe4209ff939",
 "91af86ad-2961-4c31-8986-6bc57fe080d5",
 "91fe0596-b083-4113-a494-419ce4a17f0a",
 "920f5a67-f591-4243-82c4-0606837c10c6",
@@ -4817,6 +4803,7 @@
 "937214db-c340-412f-b4bd-48b41a7dfa8a",
 "93963908-ac1a-4ced-aa8e-6b0060d28f77",
 "9396af28-7480-4c63-8b8e-2e5268ecaac4",
+"939746d9-360e-4dc1-ba26-9430a30e0074",
 "93a497d3-86cc-4858-8192-3ed8138ff6e2",
 "93c15f81-9c55-40c5-8a7c-1779a891c4c0",
 "93d1a0b2-2f64-4ebe-aad2-0499147f9685",
@@ -4867,6 +4854,7 @@
 "99d8510a-bc70-4bfd-84e9-2bb81a53f286",
 "9a130694-d978-4aed-ba3c-00c2e6549ad6",
 "9a1cd8f7-9da2-4367-bfa9-d9882980405d",
+"9a3d8cdb-5657-46c8-b420-9088aec189bd",
 "9a5bfd8b-766c-4fbd-a1e9-d2a7eeaf9d30",
 "9a5c4039-e397-40b2-9440-42b63a564f6d",
 "9a5e43a3-e131-4f49-95ab-0839874b3202",
@@ -5152,6 +5140,7 @@
 "be22787e-0d16-4ee7-a940-bdb8ea8e903f",
 "be2dc777-ac7d-4946-a5d5-b1bff342975f",
 "be3b344f-e0ef-42ab-a5b5-3b226644dc37",
+"be4b3cf6-b139-432f-a5d5-52b7db6cf74f",
 "be90619c-9d78-4fa0-8e68-c076883bb73b",
 "bea86153-9907-43c5-afce-d4d63988acef",
 "becc8c59-e049-4ee1-8f4e-ee329081129e",
@@ -6604,6 +6593,10 @@
 "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
 ],
 "gh:schoolmint": [],
+"gh:scmaea": [],
+"gh:scopely": [],
+"gh:scoutmotors": [],
+"gh:scoutspace": [],
 "gh:sesco": [],
 "gh:sevenresearch": [
 "https://job-boards.greenhouse.io/sevenresearch/jobs/4895047008",
@@ -6799,7 +6792,8 @@
 ],
 "gh:vaticlabs": [],
 "gh:veeamsoftware": [
-"https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101"
+"https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101",
+"https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5073029101"
 ],
 "gh:verainstituteofjustice": [],
 "gh:vercel": [],
@@ -8063,6 +8057,7 @@
 "https://jobs.smartrecruiters.com/LLNL/3743990015740565",
 "https://jobs.smartrecruiters.com/LLNL/3743990015740586",
 "https://jobs.smartrecruiters.com/LLNL/3743990015740696",
+"https://jobs.smartrecruiters.com/LLNL/3743990016166026",
 "https://jobs.smartrecruiters.com/LLNL/3743990016610101",
 "https://jobs.smartrecruiters.com/LLNL/3743990016610216",
 "https://jobs.smartrecruiters.com/LLNL/3743990016610426",
@@ -8201,6 +8196,28 @@
 "https://jobs.smartrecruiters.com/techo-bloc/744000168741929",
 "https://jobs.smartrecruiters.com/techo-bloc/744000168743049"
 ],
+"wd:accenture.wd103/AccentureCareers": [],
+"wd:accenture.wd103/AvanadeCareers": [],
+"wd:adobe.wd5/external_experienced": [
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Basel/XMLNAME-2027-Intern--Software-Engineer_R173015",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666"
+],
+"wd:aero.wd5/external": [
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-Systems-Engineering-Graduate-Intern_R016527",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
+"https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260"
+],
 "wd:aimco.wd10/AIMCoCareers": [],
 "wd:alliedsolutions.wd501/Allied_External": [],
 "wd:allstate.wd5/sourcing_event": [
@@ -8221,10 +8238,19 @@
 ],
 "wd:arlo.wd12/External_Careers": [],
 "wd:arrow.wd1/AC": [],
+"wd:arrowstreetcapital.wd5/Campus_Careers": [
+"https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561"
+],
+"wd:autodesk.wd1/Ext": [],
+"wd:autodesk.wd1/uni": [],
 "wd:azmag.wd108/magcareers": [],
+"wd:badgermeter.wd5/US_CareerSite": [
+"https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645"
+],
 "wd:bannerhealth.wd108/Careers": [],
 "wd:bci.wd10/BCI_Careers": [],
 "wd:bdc.wd10/BDC_Careers": [],
+"wd:broadcom.wd1/External_Career": [],
 "wd:buildertrend.wd108/External_Careers": [],
 "wd:capitalone.wd12/Capital_One": [
 "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
@@ -8245,9 +8271,14 @@
 "https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Data-Engineering-Intern_R-2025-221",
 "https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Salesforce-Developer-Intern_R-2025-220"
 ],
+"wd:cisco.wd5/cisco_careers": [],
 "wd:cisive.wd108/Cisive": [
 "https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Intern--Software-Developer_JR100211",
 "https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290"
+],
+"wd:cohesity.wd5/Cohesity_Careers": [
+"https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Cohesity---Heathrow/Security-Governance---Risk-Intern_R04596-1",
+"https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2"
 ],
 "wd:compassion.wd5/CompassionCareersPrivateLink": [],
 "wd:conehealth.wd12/cone_health-careers": [],
@@ -8309,6 +8340,37 @@
 "wd:insperity.wd12/NSP": [],
 "wd:investquebec.wd10/ext": [],
 "wd:keyera.wd10/Keyera_Careers": [],
+"wd:kla.wd1/Search": [
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Reliability-Intern_2642011-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641428",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641431",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641432",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641433",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698"
+],
 "wd:kohls.wd504/kohlscareers": [],
 "wd:maryfreebed.wd12/mfb": [
 "https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/IT-Intern---Summer-2027_JB103360"
@@ -8569,6 +8631,27 @@
 "addepar|softwareengineerintern": {
 "feed:simplify": "2026-12-29"
 },
+"adobe|2027internaiarchitecture": {
+"career page": "2026-12-29"
+},
+"adobe|2027internemergingtechnologyinnovation": {
+"career page": "2026-12-29"
+},
+"adobe|2027interngtmaiengineerintern": {
+"career page": "2026-12-29"
+},
+"adobe|2027interngtmaiproductmanagementintern": {
+"career page": "2026-12-29"
+},
+"adobe|2027internmachinelearningengineer": {
+"career page": "2026-12-29"
+},
+"adobe|2027internsecurityengineer": {
+"career page": "2026-12-29"
+},
+"adobe|2027internsoftwareengineer": {
+"career page": "2026-12-29"
+},
 "adobe|aiarchitectureintern": {
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
@@ -8608,6 +8691,27 @@
 "advanced assembly products|aiautomationengineerintern": {
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
+},
+"aerospace corporation|2027computersciencedataengineeringgradintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027defensivecyberoperationsgradintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027hardwaresecurityengineeringgradintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027powersystemsengineeringgraduateintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027softwareengineeringgradintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027softwaretoolsandassuranceengineeringgradintern": {
+"career page": "2026-12-29"
+},
+"aerospace corporation|2027softwaretoolsandassurancegradintern": {
+"career page": "2026-12-29"
 },
 "aerospace corporation|computersciencedataengineeringinterndatacentricplatformsandarchitecturesdepartmentinformationsystemsandcyberdivision": {
 "feed:simplify": "2026-12-29"
@@ -9562,6 +9666,9 @@
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
+"arrowstreet|softwareengineerinternsummer2027": {
+"career page": "2026-12-29"
+},
 "artefact|dataconsultantinternclcomx": {
 "career page": "2026-12-29"
 },
@@ -9907,6 +10014,7 @@
 "feed:simplify": "2026-12-29"
 },
 "badger meter|softwareengineeringintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
@@ -10227,6 +10335,9 @@
 },
 "birdseye security solutions|softwaredeveloperintern": {
 "feed:simplify": "2026-12-29",
+"feed:vansh": "2026-12-29"
+},
+"bitdeer|researchengineerinternmodelefficiency": {
 "feed:vansh": "2026-12-29"
 },
 "bitdeer|researchengineermodelefficiencyintern": {
@@ -11693,8 +11804,14 @@
 "career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
+"cohesity|securitygovernanceriskintern": {
+"career page": "2026-12-29"
+},
 "cohesity|softwareengineeringintern": {
 "feed:vansh": "2026-12-29"
+},
+"cohesity|softwareengineeringinternsummer2027": {
+"career page": "2026-12-29"
 },
 "cohesity|softwareengineerintern": {
 "feed:simplify": "2026-12-29"
@@ -11749,10 +11866,14 @@
 "feed:vansh": "2026-12-29"
 },
 "cologix|businessintelligencedataanalyticsintern": {
-"feed:simplify": "2026-12-29"
+"feed:simplify": "2026-12-29",
+"feed:vansh": "2026-12-29"
 },
 "cologix|datacenteraiandsoftwaredevelopmentintern": {
 "feed:simplify": "2026-12-29"
+},
+"cologix|softwaredevelopmentinterndatacenterai": {
+"feed:vansh": "2026-12-29"
 },
 "colorfuel|softwaredeveloperintern": {
 "feed:vansh": "2026-12-29"
@@ -15142,45 +15263,90 @@
 "kla|aiengineerintern": {
 "feed:simplify": "2026-12-29"
 },
+"kla|aimlengineeringinternmodelevaluationscalabilityagenticai": {
+"career page": "2026-12-29"
+},
+"kla|aimlengineerinternship": {
+"career page": "2026-12-29"
+},
 "kla|aimlsoftwareengineerintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
 "kla|algorithmengineeringintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
+"kla|algorithmengineeringinternaicomputervisionsoftwareengineering": {
+"career page": "2026-12-29"
+},
 "kla|algorithmengineeringinterngpucuda": {
+"career page": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
 "kla|algorithmengineerinterngpucuda": {
 "feed:simplify": "2026-12-29"
 },
 "kla|computervisionalgorithmengineeringintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
 "kla|computervisionmachinelearningintern": {
 "feed:simplify": "2026-12-29"
 },
 "kla|edgeaismartsensorsintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
 "kla|engineeringaianalyticsforroboticsintern": {
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
+"kla|installationopexinternsystemsmodernizationaianalytics": {
+"career page": "2026-12-29"
+},
+"kla|internshipmachinelearningaiinternphysicsinformedmodelingofwafershapeandbondinginducedoverlay": {
+"career page": "2026-12-29"
+},
 "kla|machinelearningaiinternphysicsinformedmodelingofwafershapeand": {
 "feed:simplify": "2026-12-29"
 },
+"kla|machinelearningengineerintern": {
+"career page": "2026-12-29"
+},
+"kla|mechatronicssystemsengineeringinternship": {
+"career page": "2026-12-29"
+},
+"kla|opticalsystemsengineeringintern": {
+"career page": "2026-12-29"
+},
+"kla|reliabilityintern": {
+"career page": "2026-12-29"
+},
 "kla|softwareapplicationsengineeringintern": {
+"career page": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
 "kla|softwareapplicationsengineerintern": {
 "feed:simplify": "2026-12-29"
+},
+"kla|softwareengineeraimlintern": {
+"career page": "2026-12-29"
+},
+"kla|softwareengineeringintern": {
+"career page": "2026-12-29"
 },
 "kla|softwareengineeringinternaimlfordiagnosticscalibration": {
 "feed:vansh": "2026-12-29"
 },
 "kla|softwareengineeringinterncandunix": {
 "feed:vansh": "2026-12-29"
+},
+"kla|softwareengineeringinterncunix": {
+"career page": "2026-12-29"
+},
+"kla|softwareengineeringinterntoolinganalyticsautomation": {
+"career page": "2026-12-29"
 },
 "kla|softwareengineerintern": {
 "feed:simplify": "2026-12-29",
@@ -15197,10 +15363,17 @@
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
+"kla|softwarequalityengineeringintern": {
+"career page": "2026-12-29"
+},
+"kla|systemengineeringintern": {
+"career page": "2026-12-29"
+},
 "kla|systemengineerintern": {
 "feed:simplify": "2026-12-29"
 },
 "kla|systemsengineeringintern": {
+"career page": "2026-12-29",
 "feed:simplify": "2026-12-29"
 },
 "klick|associatedatasolutionsconsultantintern": {
@@ -15391,6 +15564,9 @@
 "career page": "2026-12-29"
 },
 "lawrence livermore national laboratory llnl|computingundergraduatestudentinterndevopsinternshipprogramsummer2027": {
+"career page": "2026-12-29"
+},
+"lawrence livermore national laboratory llnl|computingundergraduatestudentinternhpcclusterengineeracademyinternshipprogram": {
 "career page": "2026-12-29"
 },
 "lawrence livermore national laboratory llnl|criticalinfrastructureanalysisgraduateinterncyberandcriticalinfrastructuresummerinstitute": {
@@ -17486,6 +17662,9 @@
 "oscar health|softwareengineeringintern": {
 "feed:vansh": "2026-12-29"
 },
+"oshkosh|digitaltechnologyinternapplicationdevelopment": {
+"feed:vansh": "2026-12-29"
+},
 "our national conversation|softwaredevelopmentintern": {
 "feed:simplify": "2026-12-29"
 },
@@ -17693,7 +17872,8 @@
 "feed:vansh": "2026-12-29"
 },
 "paylocity|implementationsoftwareengineerintern": {
-"feed:simplify": "2026-12-29"
+"feed:simplify": "2026-12-29",
+"feed:vansh": "2026-12-29"
 },
 "paylocity|machinelearningengineerintern": {
 "feed:simplify": "2026-12-29"
@@ -17986,6 +18166,9 @@
 },
 "port authority ny nj|businessdataanalyticsintern": {
 "feed:simplify": "2026-12-29",
+"feed:vansh": "2026-12-29"
+},
+"port authority ny nj|customerservicedataanalyticsinternezpass": {
 "feed:vansh": "2026-12-29"
 },
 "port authority ny nj|dataanalysisperformancereportingintern": {
@@ -18595,7 +18778,8 @@
 "feed:simplify": "2026-12-29"
 },
 "redwire|softwareengineerintern": {
-"feed:simplify": "2026-12-29"
+"feed:simplify": "2026-12-29",
+"feed:vansh": "2026-12-29"
 },
 "reflect orbital|flightsoftwareengineeringintern": {
 "career page": "2026-12-29"
@@ -18669,6 +18853,9 @@
 "feed:vansh": "2026-12-29"
 },
 "rescale|internagenticaisolutions": {
+"career page": "2026-12-29"
+},
+"rescale|internhpcengineerservices": {
 "career page": "2026-12-29"
 },
 "rescale|internsoftwareengineeragentplatform": {
@@ -19828,6 +20015,9 @@
 "feed:simplify": "2026-12-29",
 "feed:vansh": "2026-12-29"
 },
+"siemens|cybersecurityintern": {
+"career page": "2026-12-29"
+},
 "siemens|graduateresearchandsoftwaredevelopmentinternopssw": {
 "feed:simplify": "2026-12-29"
 },
@@ -19838,7 +20028,13 @@
 "siemens|interncommercialdataanalytics": {
 "career page": "2026-12-29"
 },
+"siemens|researchinternmachinelearningforelectronicsdesignautomation": {
+"career page": "2026-12-29"
+},
 "siemens|researchinternmachinelearningforpowersystems": {
+"career page": "2026-12-29"
+},
+"siemens|researchinternscientificmachinelearningforphysicsandsimulation": {
 "career page": "2026-12-29"
 },
 "siemens|scientificmlforfluiddynamicssimulationsintern": {
@@ -22583,6 +22779,9 @@
 "feed:vansh": "2026-12-29"
 },
 "veeam|aimlinternsummer2027": {
+"career page": "2026-12-29"
+},
+"veeam|backendintern": {
 "career page": "2026-12-29"
 },
 "veeam|machinelearninginternai": {
