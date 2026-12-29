@@ -785,6 +785,18 @@ def read_sitemap(name):
         out.append((title if title != title.lower() else title.title(), [m[1] if m else ""], u))
     return out
 
+def read_workday_sitemap(name):
+    """Smaller Workday source, used when its search is refused: one request, up to 100 jobs."""
+    host, site = name.split("/")
+    page = fetch(f"https://{host}.myworkdayjobs.com/{site}/siteMap.xml", headers={"Accept": "application/xml"}, text=True, tries=1)
+    out = []
+    for u in dict.fromkeys(html.unescape(x) for x in re.findall(r"<loc>\s*([^<\s]+)", page)):
+        m = re.search(r"/job/(?:([^/]+)/)?([^/]+)_[^/_]+$", urllib.parse.unquote(u))
+        if m: out.append((" ".join(m[2].replace("-", " ").split()), [(m[1] or "").replace("-", " ")], u))
+    return out
+
+RECENT = 30 * 86400   # newest first on Eightfold, so stop once jobs are older than this
+
 def read_site(name):
     out = []
     if name == "google":
@@ -810,8 +822,9 @@ def read_site(name):
         for start in range(0, 300, 10):
             d = fetch(f"{base}/api/pcsx/search?domain=microsoft.com&query=intern&location=&start={start}&sort_by=timestamp")["data"]
             jobs = d.get("positions") or []
-            out += [(j["name"], j.get("standardizedLocations") or j.get("locations") or [], base + j["positionUrl"]) for j in jobs]
-            if not jobs or start + 10 >= d.get("count", 0): break
+            new = [j for j in jobs if (j.get("postedTs") or time.time()) > time.time() - RECENT]
+            out += [(j["name"], j.get("standardizedLocations") or j.get("locations") or [], base + j["positionUrl"]) for j in new]
+            if len(new) < 10 or start + 10 >= d.get("count", 0): break
     elif name == "tesla":
         d = fetch("https://www.tesla.com/cua-api/apps/careers/state")
         intern = {k for k, v in d["lookup"]["types"].items() if v == "intern"}
@@ -905,9 +918,11 @@ def read(kind, name):
             for start in range(0, 300, 10):
                 d = fetch(f"{base}/api/pcsx/search?domain={domain}&query=intern&location=&start={start}&sort_by=timestamp")["data"]
                 jobs = d.get("positions") or []
-                out += [(j["name"], j.get("standardizedLocations") or j.get("locations") or [], base + j["positionUrl"]) for j in jobs]
-                if not jobs or start + 10 >= d.get("count", 0): break
-        except urllib.error.HTTPError:   # some companies use the older version
+                new = [j for j in jobs if (j.get("postedTs") or time.time()) > time.time() - RECENT]
+                out += [(j["name"], j.get("standardizedLocations") or j.get("locations") or [], base + j["positionUrl"]) for j in new]
+                if len(new) < 10 or start + 10 >= d.get("count", 0): break
+        except urllib.error.HTTPError as e:   # some companies use the older version
+            if e.code == 429: raise
             for j in fetch(f"{base}/api/apply/v2/jobs?domain={domain}&start=0&num=100&query=intern&sort_by=new").get("positions") or []:
                 out.append((j["name"], j.get("locations") or [], j.get("canonicalPositionUrl") or f"{base}/careers/job/{j['id']}"))
     elif kind == "wd":
@@ -940,11 +955,14 @@ def read_feed(source):
         if wanted(title if INTERN.search(title) else title + " Intern", locs): out.append((c, title, locs, x["url"], x["id"]))
     return out
 
-def check(item):
+SITEMAP_ONLY = set()   # Workday boards read through their sitemap in this run
+
+def check(item, sitemap=False):
     board, company = item
     try:
         if board in FEEDS: return board, company, read_feed(board), None
-        jobs = [(company, t.strip(), [l.strip() for l in ls if l.strip()], u, u) for t, ls, u in read(*board.split(":", 1)) if wanted(t, ls)]
+        jobs = [(company, t.strip(), [l.strip() for l in ls if l.strip()], u, u) for t, ls, u in (read_workday_sitemap(board[3:]) if sitemap else read(*board.split(":", 1))) if wanted(t, ls)]
+        if sitemap: SITEMAP_ONLY.add(board)
         return board, company, jobs, None
     except urllib.error.HTTPError as e: return board, company, [], f"HTTP {e.code}"
     except Exception as e: return board, company, [], f"{type(e).__name__}: {e}"[:100]
@@ -957,11 +975,16 @@ def limited(board):
 def check_slowly(items):
     """Check boards of one system one after another. Stop for this run once it keeps saying "too many requests"."""
     pace.seconds = 1 if limited(items[0][0]) == "Eightfold" else 0.4
-    out, busy, end = [], 0, time.time() + 600
+    out, busy, sitemap, end = [], 0, False, time.time() + 600
     for board, name in items:
         if busy >= 2 or time.time() > end: out.append((board, name, [], "postponed")); continue
-        out.append(check((board, name)))
-        busy = busy + 1 if out[-1][3] == "HTTP 429" else 0
+        res = check((board, name), sitemap)
+        if res[3] == "HTTP 429" and board.startswith("wd:") and not sitemap:
+            sitemap, pace.seconds = True, 1.5      # the search is refused, so use the lighter sitemap for the rest
+            res = check((board, name), True)
+        out.append(res)
+        busy = busy + 1 if res[3] == "HTTP 429" else 0
+    print(f"  {limited(items[0][0])}: {sum(not o[3] for o in out)} of {len(out)} read" + (" (search refused, used sitemaps)" if sitemap else ""))
     pace.seconds = 0
     return out
 
@@ -1056,6 +1079,7 @@ def main():
         if b in names:
             for url in urls: on_pages |= numbers(names[b], url)
 
+    partial = set(state.get("partial", []))   # boards read only through a sitemap so far
     for b, c, jobs, e in results:
         if e:
             if b in others: continue
@@ -1064,8 +1088,11 @@ def main():
                 f["told"] = True; broken.append(f"- {c} (`{b}`): {e}")
             continue
         state["failing"].pop(b, None)
-        known = b in state["seen"]                      # other companies' boards are only recorded the first time
-        joined += not known and b in mine and not first
+        full = b not in SITEMAP_ONLY
+        known = b in state["seen"] and not (full and b in partial)                      # other companies' boards are only recorded the first time
+        joined += b not in state["seen"] and b in mine and not first
+        if full: partial.discard(b)
+        elif not known: partial.add(b)
         old = set(state["seen"].get(b, []))
         for j in jobs:
             tracked = company(j[0]) is not None
@@ -1075,7 +1102,7 @@ def main():
             else:              # other companies are read less often, so a feed may have sent the job already
                 repeat = b in others and where and "career page" not in where
             if not known and not first and b in mine:   # one of your boards works for the first time
-                if not where and tracked: catch_up.append(j)
+                if not where and tracked and j[4] not in old: catch_up.append(j)
             elif j[4] not in old and not repeat:
                 if tracked and (known or first): new.append(j)
                 elif not tracked and known: new_other.append(j)
@@ -1091,10 +1118,11 @@ def main():
                   + (f" Other companies have {extra} matching internships open, which are saved but not listed here." if others else ""))
         if bad: issue(f"{len(bad)} sources failed on the first run", "\n".join(f"- {c} (`{b}`): {e}" for b, c, _, e in bad))
     else:
-        if catch_up: send_jobs(f"{joined} more career pages connected: {{n}} internships already open there", catch_up)
+        if catch_up: send_jobs((f"{joined} more career pages connected" if joined else "Career pages now read in full") + ": {n} internships already open there", catch_up)
         if new: send_jobs("Your companies: {n} new internship posting(s)", new)
         if new_other: send_jobs("Other companies: {n} new internship posting(s)", new_other)
     if broken: issue("Some sources have failed for a day", "\n".join(broken))
+    state["partial"] = sorted(partial)
     with open("seen.json", "w") as f: json.dump(state, f, indent=0, sort_keys=True)
     print(f"{len(new)} new at your companies, {len(new_other)} new at other companies")
 
