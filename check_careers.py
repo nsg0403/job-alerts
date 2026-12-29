@@ -1,20 +1,25 @@
 """Checks company job boards and two public internship feeds for new software, data, AI and security internships.
 New postings are sent as a GitHub issue. Everything already seen is kept in seen.json."""
-import datetime as dt, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import collections, datetime as dt, html, json, os, re, sys, threading, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 # One board per line, "type:board = Company". Add or delete lines freely.
 # gh = Greenhouse, lv = Lever, as = Ashby, sr = SmartRecruiters, wd = Workday, or = Oracle, ef = Eightfold, jv = Jobvite, jb = Jibe,
-# av = Avature, sm = a careers site's own sitemap, az = Amazon, site = the company's own site
+# av = Avature, pp = Pinpoint, sm = a careers site's own sitemap, az = Amazon, site = the company's own site
 # Meta and Goldman Sachs are not here on purpose: their sites don't allow automated collection of the job list.
+# Tesla, Citadel, Rippling, Docusign, AMD, ICE, Publicis, Blackhawk, ZS and X don't answer GitHub's servers. The feeds cover them.
+# IBM and MathWorks also block automated reading. The feeds cover IBM but not MathWorks.
 BOARDS = """
 site:google = Google
 site:apple = Apple
 site:microsoft = Microsoft
-site:tesla = Tesla
 site:tiktok = TikTok
-sm:www.citadel.com/sitemap/career.xml = Citadel
-sm:www.citadelsecurities.com/sitemap.xml = Citadel
+wd:arrow.wd1/AC = Arrow
+wd:kohls.wd504/kohlscareers = Kohl s
+sm:www.yelp.careers/sitemap.xml = Yelp
+pp:careers.wolve.com = Wolverine Trading
+as:character = Character AI
+site:retool = Retool
 sm:www.deshaw.com/sitemap.xml = D E Shaw
 sm:jobs.intuit.com/sitemap.xml = Intuit
 sm:www.att.jobs/sitemap.xml = AT T
@@ -30,15 +35,7 @@ av:jobs.siemens.com/en_US/externaljobs/SearchJobs/intern = Siemens
 av:jobs.ea.com/en_US/careers/SearchJobs/intern = Electronic Arts
 jv:nutanix = Nutanix
 jv:tylertech = Tyler Technologies
-jb:careers.docusign.com = Docusign
-jb:careers.amd.com = AMD
-jb:ice.jibeapply.com = Intercontinental Exchange
-jb:publicisgroupe.jibeapply.com = Publicis
-jb:blackhawknetwork.jibeapply.com = Blackhawk Network
-jb:jobs.zs.com = ZS
 jb:www.github.careers = GitHub
-site:rippling = Rippling
-site:x = X Development
 ef:morganstanley.eightfold.ai/morganstanley.com = Morgan Stanley
 ef:career.mlp.com/mlp.com = Millennium
 gh:veritiongroupllc = Verition
@@ -355,6 +352,7 @@ gh:zscaler = Zscaler
 # Boards of all other companies are in more_boards.txt, in the same format. Delete that file to follow only your own list.
 OTHERS_FILE = "more_boards.txt"
 OTHERS_EVERY_MINUTES = 60
+WORKDAY_OTHERS_PER_RUN = 50   # Workday limits how much one computer may ask, so its other boards take turns
 
 # Public internship feeds. They also cover companies whose own site can't be read.
 FEEDS = {
@@ -719,7 +717,7 @@ US_ONLY = False
 
 # ---- Filters (matched against the job title) ----
 INTERN=re.compile(r"student researcher|\bintern(s|ship|ships)?\b|\bco-?op\b",re.I)
-YES=re.compile(r"student researcher|software|\bswe\b|\bsde\b|developer|back.?end|front.?end|full.?stack|machine learning|\bml\b|\bai\b|artificial|\bdata\b|platform|infrastructure|distributed|cloud|devops|reliability|\bsre\b|production engineer|programm|computer science|technology|security|cyber|research engineer|applied scien|algorithm|systems? engineer|web|\bit\b|forward deployed|solutions engineer",re.I)
+YES=re.compile(r"student researcher|compiler|\bhpc\b|summer (analyst|associate)\b.*\bengineering|software|\bswe\b|\bsde\b|developer|back.?end|front.?end|full.?stack|machine learning|\bml\b|\bai\b|artificial|\bdata\b|platform|infrastructure|distributed|cloud|devops|reliability|\bsre\b|production engineer|programm|computer science|technology|security|cyber|research engineer|applied scien|algorithm|systems? engineer|web|\bit\b|forward deployed|solutions engineer",re.I)
 NO=re.compile(r"\bph\.?d\b|postdoc|high school|data cent(er|re)|\b(sales|marketing|legal|accounting|recruit\w*|human resources|supply chain|mechanical|electrical|civil|manufacturing|hvac|facilities)\b",re.I)
 SW=re.compile(r"software|developer|machine learning|back.?end|full.?stack",re.I)
 DROP=re.compile(r"\bembedded\b|firmware|\bquant(s|itative)?\b",re.I)
@@ -742,10 +740,19 @@ def wanted(title, locs):
     return not US_ONLY or any(US.search(l) or not ABROAD.search(l) for l in locs or [""])
 
 # ---- Reading the boards ----
-def fetch(url, body=None, headers=None, text=False):
+pace = threading.local()   # seconds to wait before each request, for systems that limit requests
+
+def fetch(url, body=None, headers=None, text=False, tries=2):
     h = {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0", **(headers or {})}
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers=h)
-    with urllib.request.urlopen(req, timeout=30) as r: return r.read().decode("utf-8", "replace") if text else json.load(r)
+    time.sleep(getattr(pace, "seconds", 0))
+    try: r = urllib.request.urlopen(req, timeout=30)
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or tries <= 1: raise
+        wait = e.headers.get("Retry-After") or ""   # asked to slow down, so wait and try once more
+        time.sleep(min(int(wait) if wait.isdigit() else 30, 90))
+        return fetch(url, body, headers, text, tries - 1)
+    with r: return r.read().decode("utf-8", "replace") if text else json.load(r)
 
 def as_intern(title):
     """For lists that only hold internships, where the title may not say so."""
@@ -768,7 +775,7 @@ def read_sitemap(name):
     out = []
     for u in dict.fromkeys(urls):
         path = urllib.parse.unquote(urllib.parse.urlparse(u).path)
-        if not re.search(r"\d{4,}|/details/", path) or re.search(r"/(category|employment|c)/|/blog", path): continue
+        if not re.search(r"\d{4,}|/details/", path) or re.search(r"/(category|employment|c|event)/|/blog", path): continue
         slug = next((p for p in path.split("/") if INTERN.search(p.replace("-", " "))), None)
         if not slug: continue
         title = " ".join(slug.replace("-", " ").replace("_", " ").split())
@@ -824,14 +831,11 @@ def read_site(name):
                 while c: place.append(c.get("en_name") or ""); c = c.get("parent")
                 out.append((as_intern(j["title"]), [", ".join(filter(None, place)).replace("United States of America", "USA")], link.format(j["id"])))
             if not jobs or offset + 100 >= d.get("count", 0): break
-    elif name == "rippling":
-        for n in range(50):
-            d = fetch(f"https://ats.rippling.com/api/v2/board/rippling/jobs?page={n}&pageSize=100")
-            out += [(j["name"], [l.get("name") or "" for l in j.get("locations") or []], j["url"]) for j in d.get("items") or []]
-            if n + 1 >= d.get("totalPages", 0): break
-    elif name == "x":
-        for url, text in links(fetch("https://x.company/careers/", headers={"Accept": "text/html"}, text=True), r"/careers/\d+"):
-            out.append((text, [""], urllib.parse.urljoin("https://x.company", url)))
+    elif name == "retool":
+        page = fetch("https://retool.com/careers", headers={"Accept": "text/html"}, text=True)
+        for path in dict.fromkeys(re.findall(r'href="(/careers/[^"#?]+--[^"#?]+)"', page)):
+            title, *rest = path.split("/")[-1].split("--")
+            out.append((title.replace("-", " ").title(), [rest[-1].replace("-", " ").title()], "https://retool.com" + path))
     if not out: raise ValueError("no jobs found, so the site may have changed")
     return out
 
@@ -882,6 +886,9 @@ def read(kind, name):
             seen.update(page)
         if not seen: raise ValueError("no jobs found, so the site may have changed")
         out = [(t, [""], u) for u, t in seen.items()]
+    elif kind == "pp":
+        for j in fetch(f"https://{name}/postings.json")["data"]:
+            out.append((j["title"], [(j.get("location") or {}).get("name") or ""], j["url"]))
     elif kind == "jv":
         page = fetch(f"https://jobs.jobvite.com/{name}/search?q=intern", headers={"Accept": "text/html"}, text=True)
         out = [(t, [""], "https://jobs.jobvite.com" + u) for u, t in links(page, r"/job/\w+")]
@@ -910,7 +917,7 @@ def read(kind, name):
             page = fetch(f"{base}/wday/cxs/{host.split('.')[0]}/{site}/jobs",
                          {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"}).get("jobPostings") or []
             out += [(j["title"], [j.get("locationsText") or ""], f"{base}/{site}{j.get('externalPath', '')}") for j in page if j.get("title")]
-            if len(page) < 20: break
+            if len(page) < 20 or (offset and not any(INTERN.search(j.get("title") or "") for j in page)): break
     elif kind == "az":
         for j in fetch("https://www.amazon.jobs/en/search.json?base_query=intern&sort=recent&result_limit=100")["jobs"]:
             out.append((j["title"], [(j.get("location") or "").replace("US,", "USA,")], "https://www.amazon.jobs" + j["job_path"]))
@@ -923,7 +930,7 @@ def read_feed(source):
         c = company(x["company_name"]) or x["company_name"].strip()
         if not x.get("active") or not x.get("is_visible", True): continue
         term = x.get("terms") or [x.get("season") or "N/A"]
-        if not any(k in ("Summer 2027", "Fall 2027", "Summer", "Fall", "N/A") for k in term): continue
+        if not any(k == "N/A" or re.fullmatch(r"(\w+/)?(Summer|Fall)( 2027)?", k) for k in term): continue
         locs = x.get("locations") or []
         if US_ONLY and locs and not any(US.search(l) and not FOREIGN.search(l) for l in locs): continue
         degrees = x.get("degrees") or []
@@ -941,6 +948,22 @@ def check(item):
         return board, company, jobs, None
     except urllib.error.HTTPError as e: return board, company, [], f"HTTP {e.code}"
     except Exception as e: return board, company, [], f"{type(e).__name__}: {e}"[:100]
+
+def limited(board):
+    """Name of the shared system that limits requests, or None."""
+    if board.startswith("wd:"): return "Workday " + board.split("/")[0].split(".")[-1]
+    if board.startswith("ef:") or board == "site:microsoft": return "Eightfold"
+
+def check_slowly(items):
+    """Check boards of one system one after another. Stop for this run once it keeps saying "too many requests"."""
+    pace.seconds = 1 if limited(items[0][0]) == "Eightfold" else 0.4
+    out, busy, end = [], 0, time.time() + 600
+    for board, name in items:
+        if busy >= 2 or time.time() > end: out.append((board, name, [], "postponed")); continue
+        out.append(check((board, name)))
+        busy = busy + 1 if out[-1][3] == "HTTP 429" else 0
+    pace.seconds = 0
+    return out
 
 # ---- Sending the alert ----
 def rank(job):
@@ -988,30 +1011,46 @@ def main():
     first = not os.path.exists("seen.json")
     state = {"seen": {}, "failing": {}, "titles": {}} if first else json.load(open("seen.json"))
 
+    if "checked" not in state: state["failing"], state["checked"] = {}, {}
+    checked = state["checked"]      # when each Workday and Eightfold board was last read
+
     mine = parse(BOARDS)
-    others = {}
+    all_others = {b: c for b, c in parse(open(OTHERS_FILE, encoding="utf-8").read()).items() if b not in mine} if os.path.exists(OTHERS_FILE) else {}
+    turn = sorted((b for b in all_others if b.startswith("wd:")), key=lambda b: checked.get(b, ""))[:WORKDAY_OTHERS_PER_RUN]
+    others = {b: all_others[b] for b in turn}
     last = state.get("others_checked")
-    if os.path.exists(OTHERS_FILE) and (not last or now - dt.datetime.fromisoformat(last) > dt.timedelta(minutes=OTHERS_EVERY_MINUTES - 10)):
-        others = {b: c for b, c in parse(open(OTHERS_FILE, encoding="utf-8").read()).items() if b not in mine}
+    if all_others and (not last or now - dt.datetime.fromisoformat(last) > dt.timedelta(minutes=OTHERS_EVERY_MINUTES - 10)):
+        others.update({b: c for b, c in all_others.items() if not b.startswith("wd:")})
         state["others_checked"] = now.isoformat()
     boards = {**mine, **others, **{f: "Internship feed" for f in FEEDS}}   # feeds go last, after the career pages
-    with ThreadPoolExecutor(32) as ex: results = list(ex.map(check, boards.items()))
+    slow = collections.defaultdict(list)
+    for b, c in boards.items():
+        if limited(b): slow[limited(b)].append((b, c))
+    for items in slow.values(): items.sort(key=lambda i: (i[0] in others, checked.get(i[0], "")))   # yours first, then the longest unread
+    with ThreadPoolExecutor(32) as ex:
+        waiting = [ex.submit(check_slowly, items) for items in slow.values()]
+        found = {res[0]: res for res in ex.map(check, [i for i in boards.items() if not limited(i[0])])}
+        for w in waiting: found.update({res[0]: res for res in w.result()})
+    results = [found[b] for b in boards]
+    for b, _, _, e in results:
+        if limited(b) and e not in ("postponed", "HTTP 429"): checked[b] = now.isoformat()
 
     main_results = [r for r in results if r[0] not in others]
     good, bad = [r for r in main_results if not r[3]], [r for r in main_results if r[3]]
     print(f"{len(good)} sources read, {len(bad)} failed")
-    for b, c, _, e in bad: print(f"  FAILED {c} ({b}): {e}")
+    for b, c, _, e in sorted(bad, key=lambda x: x[3]): print(f"  FAILED {c} ({b}): {e}")
     if others: print(f"{sum(not r[3] for r in results if r[0] in others)} of {len(others)} other boards read")
     if not good: sys.exit("No source could be read. Nothing was saved.")
 
-    new, new_other, broken = [], [], []
+    new, new_other, broken, catch_up, joined = [], [], [], [], 0
+    state["failing"] = {b: f for b, f in state["failing"].items() if b in boards}
     cutoff = (now.date() - dt.timedelta(days=45)).isoformat()
     titles = {k: {s: d for s, d in w.items() if d >= cutoff} for k, w in state.get("titles", {}).items()}
     titles = state["titles"] = {k: w for k, w in titles.items() if w}
     kind = lambda b: b if b in FEEDS else "career page"
     # Job numbers in links show that a feed job is one a career page already gave us.
     numbers = lambda c, url: {f"{norm(c)}|{n}" for n in re.findall(r"\d{6,}", url)}
-    names = {**parse(open(OTHERS_FILE, encoding="utf-8").read() if os.path.exists(OTHERS_FILE) else ""), **mine}
+    names = {**all_others, **mine}
     on_pages = set()
     for b, urls in state["seen"].items():
         if b in names:
@@ -1025,7 +1064,8 @@ def main():
                 f["told"] = True; broken.append(f"- {c} (`{b}`): {e}")
             continue
         state["failing"].pop(b, None)
-        known = b in state["seen"]                      # a board read for the first time is only recorded
+        known = b in state["seen"]                      # other companies' boards are only recorded the first time
+        joined += not known and b in mine and not first
         old = set(state["seen"].get(b, []))
         for j in jobs:
             tracked = company(j[0]) is not None
@@ -1034,7 +1074,9 @@ def main():
                 repeat = "career page" in where or (where and b not in where) or on_pages & numbers(j[0], j[3])
             else:              # other companies are read less often, so a feed may have sent the job already
                 repeat = b in others and where and "career page" not in where
-            if j[4] not in old and not repeat:
+            if not known and not first and b in mine:   # one of your boards works for the first time
+                if not where and tracked: catch_up.append(j)
+            elif j[4] not in old and not repeat:
                 if tracked and (known or first): new.append(j)
                 elif not tracked and known: new_other.append(j)
             where[kind(b)] = today
@@ -1049,6 +1091,7 @@ def main():
                   + (f" Other companies have {extra} matching internships open, which are saved but not listed here." if others else ""))
         if bad: issue(f"{len(bad)} sources failed on the first run", "\n".join(f"- {c} (`{b}`): {e}" for b, c, _, e in bad))
     else:
+        if catch_up: send_jobs(f"{joined} more career pages connected: {{n}} internships already open there", catch_up)
         if new: send_jobs("Your companies: {n} new internship posting(s)", new)
         if new_other: send_jobs("Other companies: {n} new internship posting(s)", new_other)
     if broken: issue("Some sources have failed for a day", "\n".join(broken))
