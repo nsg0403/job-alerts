@@ -1,16 +1,16 @@
 {
 "checked": {
-"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:career.mlp.com/mlp.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:careers.qualcomm.com/qualcomm.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:eaton.eightfold.ai/eaton.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:johndeere.eightfold.ai/johndeere.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-31T07:07:48.597515+00:00",
-"ef:paypal.eightfold.ai/paypal.com": "2026-12-31T07:07:48.597515+00:00",
-"site:microsoft": "2026-12-31T07:07:48.597515+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:career.mlp.com/mlp.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:careers.qualcomm.com/qualcomm.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-31T21:47:09.123947+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2026-12-31T21:47:09.123947+00:00",
+"site:microsoft": "2026-12-31T21:47:09.123947+00:00",
 "wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
-"wd:accenture.wd103/AvanadeCareers": "2026-12-30T03:22:13.400453+00:00",
+"wd:accenture.wd103/AvanadeCareers": "2026-12-31T21:47:09.123947+00:00",
 "wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
 "wd:aero.wd5/external": "2026-12-29T09:19:45.232507+00:00",
 "wd:aimco.wd10/AIMCoCareers": "2026-12-29T01:52:25.762785+00:00",
@@ -29,18 +29,18 @@
 "wd:blackrock.wd1/BlackRock_Professional": "2026-12-31T07:07:48.597515+00:00",
 "wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
 "wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
-"wd:capitalone.wd12/Capital_One": "2026-12-31T15:38:56.929857+00:00",
+"wd:capitalone.wd12/Capital_One": "2026-12-31T21:47:09.123947+00:00",
 "wd:cibc.wd3/search": "2026-12-30T03:22:13.400453+00:00",
 "wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:crowdstrike.wd5/crowdstrikecareers": "2026-12-30T11:09:26.408599+00:00",
-"wd:crowe.wd12/external_careers": "2026-12-31T15:38:56.929857+00:00",
+"wd:crowe.wd12/external_careers": "2026-12-31T21:47:09.123947+00:00",
 "wd:disney.wd5/disneycareer": "2026-12-30T18:40:22.896316+00:00",
 "wd:disney.wd5/disneycareerdc": "2026-12-30T18:40:22.896316+00:00",
 "wd:ensemblehp.wd5/ensemblehealthpartnerscareers": "2026-12-31T07:07:48.597515+00:00",
 "wd:equifax.wd5/UR_External": "2026-12-31T07:07:48.597515+00:00",
 "wd:equinix.wd1/External": "2026-12-31T07:07:48.597515+00:00",
-"wd:expedia.wd108/search": "2026-12-31T15:38:56.929857+00:00",
+"wd:expedia.wd108/search": "2026-12-31T21:47:09.123947+00:00",
 "wd:fox.wd1/Domestic": "2026-12-31T07:07:48.597515+00:00",
 "wd:ghr.wd1/us-emplsv": "2026-12-31T07:07:48.597515+00:00",
 "wd:gilead.wd1/gileadcareers": "2026-12-31T07:07:48.597515+00:00",
@@ -51,46 +51,22 @@
 "wd:kla.wd1/annarbor": "2026-12-31T07:07:48.597515+00:00",
 "wd:kohls.wd504/kohlscareers": "2026-12-31T00:24:00.482637+00:00",
 "wd:marvell.wd1/MarvellCareers2": "2026-12-31T07:07:48.597515+00:00",
-"wd:mutualofomaha.wd108/External": "2026-12-31T15:38:56.929857+00:00",
-"wd:my7elevenhr.wd12/Careers": "2026-12-31T15:38:56.929857+00:00",
-"wd:postman.wd108/careers": "2026-12-31T15:38:56.929857+00:00",
+"wd:mutualofomaha.wd108/External": "2026-12-31T21:47:09.123947+00:00",
+"wd:my7elevenhr.wd12/Careers": "2026-12-31T21:47:09.123947+00:00",
+"wd:postman.wd108/careers": "2026-12-31T21:47:09.123947+00:00",
 "wd:pwc.wd3/Global_Campus_Careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:pwc.wd3/Global_Experienced_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:pwc.wd3/US_Entry_Level_Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2026-12-31T15:38:56.929857+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2026-12-31T15:38:56.929857+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-31T15:38:56.929857+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2026-12-31T21:47:09.123947+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2026-12-31T21:47:09.123947+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-31T21:47:09.123947+00:00",
 "wd:sec.wd3/Samsung_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
 "wd:walmart.wd504/WalmartExternal": "2026-12-30T18:40:22.896316+00:00",
-"wd:zebra.wd501/Zebra_careers": "2026-12-31T15:38:56.929857+00:00"
+"wd:zebra.wd501/Zebra_careers": "2026-12-31T21:47:09.123947+00:00"
 },
 "failing": {
-"ef:career.mlp.com/mlp.com": {
-"since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"ef:careers.qualcomm.com/qualcomm.com": {
-"since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
-},
-"ef:explore.jobs.netflix.net/netflix.com": {
-"since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"ef:morganstanley.eightfold.ai/morganstanley.com": {
-"since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"site:microsoft": {
-"since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"wd:accenture.wd103/AvanadeCareers": {
-"since": "2026-12-30T11:09:26.408599+00:00",
-"told": true
-},
 "wd:adobe.wd5/external_experienced": {
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
@@ -165,7 +141,7 @@
 },
 "wd:crowdstrike.wd5/crowdstrikecareers": {
 "since": "2026-12-30T18:40:22.896316+00:00",
-"told": false
+"told": true
 },
 "wd:disney.wd5/disneycareer": {
 "since": "2026-12-31T00:24:00.482637+00:00",
@@ -432,7 +408,7 @@
 "told": true
 }
 },
-"others_checked": "2026-12-31T15:38:56.929857+00:00",
+"others_checked": "2026-12-31T21:47:09.123947+00:00",
 "partial": [
 "wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC",
@@ -1231,6 +1207,7 @@
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531442",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531443",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/531804",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531925",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531926",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928",
@@ -1273,14 +1250,16 @@
 "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services",
 "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
 "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team",
-"https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware"
+"https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware",
+"https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"
 ],
 "ef:bostonscientific.eightfold.ai/bostonscientific.com": [
 "https://bostonscientific.eightfold.ai/careers/job/563602813827848",
 "https://bostonscientific.eightfold.ai/careers/job/563602813927174",
 "https://bostonscientific.eightfold.ai/careers/job/563602813927179",
 "https://bostonscientific.eightfold.ai/careers/job/563602813927181",
-"https://bostonscientific.eightfold.ai/careers/job/563602813968810"
+"https://bostonscientific.eightfold.ai/careers/job/563602813968810",
+"https://bostonscientific.eightfold.ai/careers/job/563602814267225"
 ],
 "ef:career.mlp.com/mlp.com": [],
 "ef:careers.qualcomm.com/qualcomm.com": [
@@ -1448,6 +1427,7 @@
 "0a607131-011d-4e84-a812-c3f3428f765f",
 "0a6e706d-2de7-472c-b17a-7703799bb606",
 "0a71cee1-35ea-4696-92a7-8b1c89978336",
+"0a849048-3b88-4b87-9328-eee279e53d5d",
 "0a868131-73e3-4015-91ad-2d97811fc491",
 "0a8ec819-e5fa-47ae-abbe-075d7e73a845",
 "0ac4d045-ae34-4b4e-a936-b96916afbe0a",
@@ -1532,6 +1512,7 @@
 "14e4cecc-8df0-4784-b302-5fa8e96fae39",
 "14e51d14-067b-43b8-80cf-dcf3c6893565",
 "15129436-ae9b-4bc6-8628-b77a5b2874fb",
+"153b89f0-693d-4f1e-89eb-828dfb0f7f5d",
 "1564dff4-1455-4c39-8484-e1940718b5df",
 "15673192-0e1c-44c5-a89a-23d9577cba4b",
 "1583afcd-ad28-41a8-9759-846dde28bf0c",
@@ -2162,6 +2143,7 @@
 "5774c34f-d7bb-4224-ad92-641e5da1f0e6",
 "57adff29-a237-40f3-ac3f-a81367ed791b",
 "57bebd99-f029-4628-b0dc-3532c4f03181",
+"57e1cb46-bc10-4cc6-88e0-851a4f8068de",
 "57f98129-2df3-437d-95d6-fc8fa761dc50",
 "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
 "581a3036-142b-434c-8421-16e9bfc5f95c",
@@ -2643,6 +2625,7 @@
 "88f8b67d-73bd-4e7b-8826-5071847f88ec",
 "88fbea40-e83c-4282-b349-ee92bb29be3f",
 "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+"89091744-a2ad-4c70-833c-5523ab61774e",
 "8912f875-586b-4416-9d66-bf20d4607d35",
 "89284ad4-64a5-4511-8de6-b7f81fabba79",
 "89458fa4-671a-4f16-80d0-b17bfb3af74d",
@@ -2713,6 +2696,7 @@
 "8f47d73c-faa0-4332-89e2-eebc74191786",
 "8f655524-9453-4c27-8dad-18456eb31071",
 "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
+"8f926926-c872-4394-a866-e10961924deb",
 "8f9eaa80-affa-444b-82f3-94a6b03565ba",
 "8fb1250c-b479-46f9-b252-d919fd611859",
 "8fc4d076-9ba1-4609-ad0f-a2f843fcda6a",
@@ -2809,6 +2793,7 @@
 "9818149e-4c13-4685-a7db-a5bb956076bf",
 "986abdef-dc72-4aa6-a4da-fbbcadaadc49",
 "98739a8e-be8d-4278-a61d-45a742339319",
+"9874db63-f853-490e-a876-1da229c79ae6",
 "988332e8-64a8-4cf4-820a-683bf32e1377",
 "98860377-289a-4a03-8249-583c9cb042ca",
 "9894da93-252f-4667-9ffe-fea0d126c96b",
@@ -3158,6 +3143,7 @@
 "bd56bba8-0e52-4875-842d-95672f25f4b6",
 "bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
 "bd7ada29-f71e-424e-8370-4d26909b6805",
+"bd869e43-56d8-4d28-8d64-f036b03e469b",
 "bdf30f76-458b-4527-9924-6423f7c5ebd4",
 "be3a51a2-f157-4eed-9425-a6f7f20ac771",
 "be628885-fde3-4b73-bb0a-58e11856e97b",
@@ -3629,6 +3615,7 @@
 "f0a9da60-9895-4079-b9cd-4026709afb56",
 "f0aadc2c-2a47-404c-bc18-f3863ab3e456",
 "f0c77c3d-ac7c-476b-b0dc-7d681b3ab21f",
+"f12edd28-7430-4c0d-9db0-ed7461757328",
 "f13352d4-3dbc-4fe3-96c7-d318271fd3c1",
 "f158d40c-7336-4126-86b0-37feccb18594",
 "f17be7f7-aa03-46fd-b07c-3e0f4355223c",
@@ -3695,6 +3682,7 @@
 "f72b8eb1-f835-4320-8b01-3ef8c671267c",
 "f7300419-4cb7-4b86-bb44-cac2e3d6a836",
 "f7389db5-8117-42b6-bd4a-c2e7b57c2f85",
+"f7487d0b-6f1f-4df8-ae6c-3f999309caae",
 "f7555677-49f3-4da9-b5a7-19268ab74d4e",
 "f7843e36-e0e4-4531-866f-60aa4149321f",
 "f79a96ee-19f6-4376-b231-9f5b5115d446",
@@ -3886,6 +3874,7 @@
 "0bcc2910-0467-4881-8e43-389a9d1edaef",
 "0bedbf69-379d-477c-94f0-2b7f36e9f52b",
 "0bf6e192-bd4b-4d84-b937-aa5b5d634f4c",
+"0c46beb4-6807-4190-a3e6-e7b034fbc3c3",
 "0c669868-c09f-4a9a-aabc-d89855637875",
 "0c6da7d5-9ac9-429b-8f43-5e86be0afe69",
 "0c6e466e-96c5-448a-ab8a-07869fa30fef",
@@ -4248,6 +4237,7 @@
 "35cec272-628e-4229-9060-12db81829da0",
 "3610e40c-e1d7-4c02-8535-298948bb1e10",
 "364ca451-0244-444f-bc7a-e4cce39a70b6",
+"36d3035c-6b36-496b-aa29-aa9074c36629",
 "36d8e049-4343-4df8-b755-a3605cc72a05",
 "36e27361-2c83-4ff8-88ef-41db41f8adf5",
 "375e3b9b-74f3-476b-923e-4c6cb11d3f03",
@@ -4685,6 +4675,7 @@
 "6dfb261e-b4bb-40b0-80e9-06777f88247f",
 "6e279e72-45f1-4eb1-bcfe-c13695713df2",
 "6e2dc91f-9213-447a-8c86-7e8f6215eb24",
+"6e3425be-bbc9-4457-926f-bf71ec283a30",
 "6e3a4fd5-28cb-4303-a27a-d5ea32dabc65",
 "6e555d10-ec83-41cc-b1b5-66b1e0c63174",
 "6e71fec6-e8ea-481f-893f-8d0c58867c27",
@@ -5107,6 +5098,7 @@
 "9bf362fe-814a-498e-8eca-094d9512c2c2",
 "9c065c4f-d079-4529-b897-0f3c9b3718ba",
 "9c080730-4d8a-4c4c-8964-16bcbc3e5c38",
+"9c114d6d-97a5-4267-b277-f2066a5c418f",
 "9c1a22b1-99a7-4551-93ef-1271aeff965a",
 "9c2e390a-3b9f-4dc9-bdc8-473c4ddf6612",
 "9c763f6a-cb9f-41bd-8851-b763abe2a014",
@@ -5158,6 +5150,7 @@
 "a219f0ab-9047-4812-a930-022f3bb0ebd4",
 "a224d25f-a4be-4c98-b314-2ffa8bcad0ea",
 "a2f1a704-2ce0-4f89-abbb-6a783383b1fa",
+"a308b8c3-50c8-4719-b02c-5b4c79454b85",
 "a32f24df-0e88-46e8-bfb5-5ea79964ba49",
 "a332d050-db41-4569-b975-0a2a1f628969",
 "a33ac699-2eec-4a1b-80bc-ca0336a0ab5b",
@@ -5679,6 +5672,7 @@
 "e4b38071-d5e3-49bc-a96b-15375363d2d9",
 "e4b5208c-760b-4ab0-a8d5-ead9e7cfd312",
 "e4f9e4fe-f38f-4735-9984-d952770bd1c4",
+"e51062cf-9980-493e-aa8d-fa54c5be63af",
 "e5195cef-ece2-401a-87ab-2b105c25c079",
 "e5448214-465d-4cfa-a31c-96883d0891c1",
 "e56cafc3-4333-4d3a-9e45-3705e4e7d6ed",
@@ -6811,7 +6805,8 @@
 "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
 "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
 "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
-"https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"
+"https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
+"https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"
 ],
 "gh:samsungsemiconductor": [
 "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003",
@@ -7349,7 +7344,8 @@
 "lv:rigetti": [],
 "lv:robust-ai": [],
 "lv:rosaiclabs": [
-"https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8"
+"https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8",
+"https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c"
 ],
 "lv:runlaminar": [],
 "lv:salesdemo-jr": [],
@@ -7593,6 +7589,7 @@
 "or:fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": [],
 "or:fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/ULSolutionsCareers": [],
 "or:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": [
+"https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028",
 "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117"
 ],
 "or:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": [],
@@ -9421,6 +9418,9 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"amazon|cloudhardwaredevelopmentengineerinternsummer2027": {
+"career page": "2026-12-31"
+},
 "amazon|dataengineerintern": {
 "career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
@@ -11147,6 +11147,9 @@
 },
 "boston scientific|aisolutionsengineeringintern": {
 "feed:vansh": "2026-12-31"
+},
+"boston scientific|customercareaiautomationinternstudentsonly": {
+"career page": "2026-12-31"
 },
 "boston scientific|datareportinginterninventorycontrolicokerkradestudentsonly": {
 "career page": "2026-12-29"
@@ -13498,6 +13501,9 @@
 "empire state realty trust|networkinfrastructureintern": {
 "career page": "2026-12-31"
 },
+"empower|datascientistintern": {
+"feed:simplify": "2026-12-31"
+},
 "encephalo investments|softwaredevelopmentintern": {
 "career page": "2026-12-31"
 },
@@ -14555,6 +14561,9 @@
 "great southern wood preserving|engineeringinterndataanalyst": {
 "feed:simplify": "2026-12-31"
 },
+"great west casualty company|datascienceintern": {
+"feed:simplify": "2026-12-31"
+},
 "great west casualty company|systemsdeveloperinternit": {
 "feed:simplify": "2026-12-31"
 },
@@ -15281,6 +15290,9 @@
 },
 "icapital network|preinvestmentstechnologysummer2027intern": {
 "career page": "2026-12-31"
+},
+"iccu|softwaredevelopmentintern": {
+"feed:vansh": "2026-12-31"
 },
 "icf international|aiengineerintern": {
 "feed:simplify": "2026-12-29"
@@ -16048,7 +16060,8 @@
 },
 "kla|edgeaismartsensorsintern": {
 "career page": "2026-12-31",
-"feed:simplify": "2026-12-31"
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
 },
 "kla|engineeringaianalyticsforroboticsintern": {
 "career page": "2026-12-31",
@@ -16601,6 +16614,9 @@
 "lloyds bank|softwareengineerintern": {
 "feed:simplify": "2026-12-31"
 },
+"loblaw companies|masterdataanalystcoop": {
+"feed:simplify": "2026-12-31"
+},
 "lockheed martin|aifactoryappsintern": {
 "feed:vansh": "2026-12-31"
 },
@@ -17044,8 +17060,14 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"mayo clinic|computationalpathologyandaiintern": {
+"feed:simplify": "2026-12-31"
+},
 "mayo clinic|graduateengineerinternsoftwaredevelopment": {
 "feed:simplify": "2026-12-31"
+},
+"mayo clinic|interncomputationalpathologyandai": {
+"career page": "2026-12-31"
 },
 "mayo clinic|internitsuppliermanagementhybrid": {
 "career page": "2026-12-30"
@@ -18490,6 +18512,10 @@
 "overland ai|softwareengineeringintern": {
 "feed:simplify": "2026-12-31"
 },
+"overwatch imaging|computervisioninterncomputervisionai": {
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
+},
 "owl cyber defense|softwareengineeringintern": {
 "feed:vansh": "2026-12-31"
 },
@@ -18644,6 +18670,9 @@
 },
 "palantir|yearatpalantirsoftwareengineerinternship": {
 "career page": "2026-12-31"
+},
+"panagora|datascientistintern": {
+"feed:vansh": "2026-12-31"
 },
 "pangram labs|airesearchintern": {
 "career page": "2026-12-31",
@@ -20240,6 +20269,10 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"rosaiclabs|platformsintern": {
+"career page": "2026-12-31",
+"feed:simplify": "2026-12-31"
+},
 "rosaiclabs|softwareengineeringintern": {
 "career page": "2026-12-31",
 "feed:simplify": "2026-12-31",
@@ -21167,7 +21200,7 @@
 "feed:vansh": "2026-12-31"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternlcssummer2027": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsimstssummer2027": {
 "career page": "2026-12-31"
@@ -21176,7 +21209,7 @@
 "career page": "2026-12-31"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsummer2027edahav": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "siemens|strategicstudentprogramsoftwareengineeringintern": {
 "feed:vansh": "2026-12-31"
@@ -23595,6 +23628,9 @@
 "trustage|itinterninnovationaitechnology": {
 "feed:vansh": "2026-12-31"
 },
+"tryp hotels|informationtechnologyintern": {
+"feed:vansh": "2026-12-31"
+},
 "ttm technologies|softwareengineerintern": {
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
@@ -23677,6 +23713,9 @@
 "uber|softwareengineerintern": {
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
+},
+"ubs|aiautomationintern": {
+"feed:simplify": "2026-12-31"
 },
 "udig|softwareengineerintern": {
 "feed:simplify": "2026-12-31",
@@ -23773,6 +23812,7 @@
 "feed:simplify": "2026-12-31"
 },
 "university of phoenix|dataengineerintern": {
+"feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "university of south florida|cybersecurityanalyststudentassistantintern": {
