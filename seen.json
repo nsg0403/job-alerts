@@ -1,14 +1,14 @@
 {
 "checked": {
-"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:career.mlp.com/mlp.com": "2026-12-31T00:24:00.482637+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2026-12-31T07:07:48.597515+00:00",
+"ef:career.mlp.com/mlp.com": "2026-12-31T07:07:48.597515+00:00",
 "ef:careers.qualcomm.com/qualcomm.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:eaton.eightfold.ai/eaton.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:johndeere.eightfold.ai/johndeere.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-31T00:24:00.482637+00:00",
-"ef:paypal.eightfold.ai/paypal.com": "2026-12-31T00:24:00.482637+00:00",
-"site:microsoft": "2026-12-31T00:24:00.482637+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2026-12-31T07:07:48.597515+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2026-12-31T07:07:48.597515+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2026-12-31T07:07:48.597515+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2026-12-31T07:07:48.597515+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2026-12-31T07:07:48.597515+00:00",
+"site:microsoft": "2026-12-31T07:07:48.597515+00:00",
 "wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
 "wd:accenture.wd103/AvanadeCareers": "2026-12-30T03:22:13.400453+00:00",
 "wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
@@ -23,33 +23,54 @@
 "wd:autodesk.wd1/Ext": "2026-12-29T09:19:45.232507+00:00",
 "wd:autodesk.wd1/uni": "2026-12-29T09:19:45.232507+00:00",
 "wd:badgermeter.wd5/US_CareerSite": "2026-12-29T09:19:45.232507+00:00",
+"wd:bah.wd1/Confidential": "2026-12-31T07:07:48.597515+00:00",
+"wd:bah.wd1/bah_jobs": "2026-12-31T07:07:48.597515+00:00",
+"wd:blackrock.wd1/BlackRock_Early_Careers_Program": "2026-12-31T07:07:48.597515+00:00",
+"wd:blackrock.wd1/BlackRock_Professional": "2026-12-31T07:07:48.597515+00:00",
+"wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
 "wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
-"wd:capitalone.wd12/Capital_One": "2026-12-31T00:24:00.482637+00:00",
+"wd:capitalone.wd12/Capital_One": "2026-12-31T07:07:48.597515+00:00",
 "wd:cibc.wd3/search": "2026-12-30T03:22:13.400453+00:00",
 "wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:crowdstrike.wd5/crowdstrikecareers": "2026-12-30T11:09:26.408599+00:00",
-"wd:crowe.wd12/external_careers": "2026-12-31T00:24:00.482637+00:00",
+"wd:crowe.wd12/external_careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:disney.wd5/disneycareer": "2026-12-30T18:40:22.896316+00:00",
 "wd:disney.wd5/disneycareerdc": "2026-12-30T18:40:22.896316+00:00",
-"wd:expedia.wd108/search": "2026-12-31T00:24:00.482637+00:00",
+"wd:ensemblehp.wd5/ensemblehealthpartnerscareers": "2026-12-31T07:07:48.597515+00:00",
+"wd:equifax.wd5/UR_External": "2026-12-31T07:07:48.597515+00:00",
+"wd:equinix.wd1/External": "2026-12-31T07:07:48.597515+00:00",
+"wd:expedia.wd108/search": "2026-12-31T07:07:48.597515+00:00",
+"wd:fox.wd1/Domestic": "2026-12-31T07:07:48.597515+00:00",
+"wd:ghr.wd1/us-emplsv": "2026-12-31T07:07:48.597515+00:00",
+"wd:gilead.wd1/gileadcareers": "2026-12-31T07:07:48.597515+00:00",
+"wd:igsenergy.wd1/IGS": "2026-12-31T07:07:48.597515+00:00",
+"wd:intel.wd1/external": "2026-12-31T07:07:48.597515+00:00",
 "wd:kla.wd1/Search": "2026-12-29T09:19:45.232507+00:00",
+"wd:kla.wd1/UR": "2026-12-31T07:07:48.597515+00:00",
+"wd:kla.wd1/annarbor": "2026-12-31T07:07:48.597515+00:00",
 "wd:kohls.wd504/kohlscareers": "2026-12-31T00:24:00.482637+00:00",
-"wd:mutualofomaha.wd108/External": "2026-12-31T00:24:00.482637+00:00",
-"wd:my7elevenhr.wd12/Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:postman.wd108/careers": "2026-12-31T00:24:00.482637+00:00",
+"wd:marvell.wd1/MarvellCareers2": "2026-12-31T07:07:48.597515+00:00",
+"wd:mutualofomaha.wd108/External": "2026-12-31T07:07:48.597515+00:00",
+"wd:my7elevenhr.wd12/Careers": "2026-12-31T07:07:48.597515+00:00",
+"wd:postman.wd108/careers": "2026-12-31T07:07:48.597515+00:00",
+"wd:pwc.wd3/Global_Campus_Careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:pwc.wd3/Global_Experienced_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:pwc.wd3/US_Entry_Level_Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-31T00:24:00.482637+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2026-12-31T07:07:48.597515+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2026-12-31T07:07:48.597515+00:00",
 "wd:sec.wd3/Samsung_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
 "wd:walmart.wd504/WalmartExternal": "2026-12-30T18:40:22.896316+00:00",
-"wd:zebra.wd501/Zebra_careers": "2026-12-31T00:24:00.482637+00:00"
+"wd:zebra.wd501/Zebra_careers": "2026-12-31T07:07:48.597515+00:00"
 },
 "failing": {
+"ef:careers.qualcomm.com/qualcomm.com": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
+},
 "wd:accenture.wd103/AvanadeCareers": {
 "since": "2026-12-30T11:09:26.408599+00:00",
 "told": false
@@ -70,6 +91,10 @@
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
 },
+"wd:asml.wd3/asmlext1": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
+},
 "wd:autodesk.wd1/Ext": {
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
@@ -80,26 +105,6 @@
 },
 "wd:badgermeter.wd5/US_CareerSite": {
 "since": "2026-12-29T17:29:33.756088+00:00",
-"told": true
-},
-"wd:bah.wd1/Confidential": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:bah.wd1/bah_jobs": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:blackrock.wd1/BlackRock_Early_Careers_Program": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:blackrock.wd1/BlackRock_Professional": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": {
-"since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
 "wd:broadcom.wd1/External_Career": {
@@ -134,22 +139,6 @@
 "since": "2026-12-31T00:24:00.482637+00:00",
 "told": false
 },
-"wd:ensemblehp.wd5/ensemblehealthpartnerscareers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:equifax.wd5/UR_External": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:equinix.wd1/External": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:fox.wd1/Domestic": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
 "wd:geaerospace.wd5/ge_externalsite": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
@@ -159,14 +148,6 @@
 "told": true
 },
 "wd:generalmotors.wd5/Careers_GM": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:ghr.wd1/us-emplsv": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:gilead.wd1/gileadcareers": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
@@ -183,14 +164,6 @@
 "told": true
 },
 "wd:hp.wd5/externalcareersite": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:igsenergy.wd1/IGS": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:intel.wd1/external": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
@@ -214,23 +187,15 @@
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
 },
-"wd:kla.wd1/UR": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:kla.wd1/annarbor": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
+"wd:kohls.wd504/kohlscareers": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
 },
 "wd:liveramp.wd5/LiveRampCareers": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
 "wd:marvell.wd1/MarvellCareers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:marvell.wd1/MarvellCareers2": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
@@ -294,9 +259,13 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
-"wd:pwc.wd3/Global_Campus_Careers": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
+"wd:pwc.wd3/Global_Experienced_Careers": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
+},
+"wd:pwc.wd3/US_Entry_Level_Careers": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
 },
 "wd:rakuten.wd1/RakutenAdvertising": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -305,6 +274,10 @@
 "wd:rakuten.wd1/RakutenAmericas": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
+},
+"wd:sec.wd3/Samsung_Careers": {
+"since": "2026-12-31T07:07:48.597515+00:00",
+"told": false
 },
 "wd:shawinc.wd1/External": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -375,11 +348,12 @@
 "told": true
 }
 },
-"others_checked": "2026-12-31T00:24:00.482637+00:00",
+"others_checked": "2026-12-31T07:07:48.597515+00:00",
 "partial": [
 "wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC",
 "wd:asml.wd3/asmlext1",
+"wd:pwc.wd3/Global_Campus_Careers",
 "wd:pwc.wd3/Global_Experienced_Careers",
 "wd:pwc.wd3/US_Entry_Level_Careers",
 "wd:sec.wd3/Samsung_Careers"
@@ -1164,6 +1138,7 @@
 "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/215931"
 ],
 "av:jobs.siemens.com/en_US/externaljobs/SearchJobs/intern": [
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/530368",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530519",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530520",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530521",
@@ -1344,6 +1319,7 @@
 "06098497-6840-4802-8838-81e0dbdec164",
 "06166538-1ff3-4007-b036-739854d71713",
 "06372494-a064-40a7-8c24-9ac8b0c381ed",
+"063db295-6cfc-4baf-8543-225cfb7c7dc8",
 "0664462a-9d7a-4e2a-8b85-6e48306bd423",
 "0673c550-4c1f-4d6c-b03d-e2185d8183b0",
 "0675d97c-b26c-431e-bdde-defc83f8f5d2",
@@ -1356,6 +1332,7 @@
 "06f7bdd0-e5fe-4c35-a2d4-b3e9af17f432",
 "07166977-0f43-4e6b-8382-d7e51eab8091",
 "071ff8ba-0296-491c-bb56-3965a546e2af",
+"073316eb-5b2d-4352-8b6b-8b4f1d5d80a5",
 "074c9d6a-c89d-49bf-b2ab-27d71b051a60",
 "074d9b09-f0c7-418f-b609-8f4b443a2fea",
 "07747630-b75c-477e-b9d3-9b3622b73e34",
@@ -3297,6 +3274,7 @@
 "d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
 "d2f52cbb-80ed-4a9f-ad68-31a1fb047e52",
 "d3046703-213d-447d-8261-7a6057c708ca",
+"d34de94a-211b-4e54-9f0d-059eada3ae3d",
 "d351a269-c79d-416c-8fab-f91ef363ddee",
 "d35f3d80-1382-4ac7-96f7-d7e26e2368c5",
 "d3951cd3-3f6a-4824-81c1-7a07742e7b8b",
@@ -3362,6 +3340,7 @@
 "da019f62-73d5-4a2c-8601-9b62b96f300c",
 "da151fb0-478a-4dc8-a909-d1d905f8c391",
 "da26fe6e-792a-47e7-aeda-05389a823662",
+"da5b8e51-155a-4040-860e-3af132e5f01f",
 "da799563-b8c7-4623-a12c-de2dfb9d65ce",
 "da95f3d5-7184-4537-9adc-647349c0c2a4",
 "dabca611-fa12-4b6e-9215-8952a2c58c16",
@@ -3405,6 +3384,7 @@
 "e01f6d33-bc5a-49f1-b93b-27f40c1eba9b",
 "e04552c3-e7b9-4f1c-b30f-985fd4bf7839",
 "e04fc4ce-39fe-4ca9-98b7-f8d9f899924c",
+"e0af30c0-eea6-4da4-9d47-44e079f479a0",
 "e0b676c6-f972-4b70-b4f3-86b7670865aa",
 "e0b870a8-3315-455a-b57d-f0c00c8a8e8a",
 "e0cf8e4d-5b4b-471a-b7ae-fb2a0930de16",
@@ -3558,6 +3538,7 @@
 "efb3d9f4-6a9d-43c4-92a7-d364afa37488",
 "f033e8cc-2b02-426f-84d1-6f78158bfb37",
 "f059bcac-24f2-41a0-981e-d2d3df6ed71d",
+"f05b6f39-d78a-479e-9c63-350a613c223b",
 "f06b088f-b45f-4daa-a9f2-f680f36623f0",
 "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
 "f0a9da60-9895-4079-b9cd-4026709afb56",
@@ -3748,6 +3729,7 @@
 "01fc6607-f112-4bf3-9323-6878fc2ef682",
 "01fca444-fee6-42c4-aa32-e9866e779f8f",
 "0202eac4-9d97-4818-97e8-a16862cb3a23",
+"02043b9e-7255-415f-9485-e7b144a7ba4a",
 "024ca398-c1d9-4fea-b67f-87f4174a09bd",
 "0262226a-d66e-4784-8524-3e516d003c4b",
 "0268cf69-e357-4444-be64-5a4216b8c2de",
@@ -4130,6 +4112,7 @@
 "2fe9df84-c1b1-41ec-9c26-8304f92f9624",
 "2feefae8-cae0-4a68-b3f4-bccace9804c6",
 "3020ebb1-b9a4-4e2e-9271-398c37bd6d6f",
+"304e643b-6656-4418-a83c-8e1ca5e08fd2",
 "304ea544-aa1c-4407-8ca7-4d167c1d2257",
 "3052c751-f1b8-4392-8013-91aafad28783",
 "30af1325-f87d-4e4e-b279-b7c7596f0ec3",
@@ -4224,6 +4207,7 @@
 "3bc2c6d7-7e3e-4af3-b12b-aef9b267fa12",
 "3bd2442b-eea9-4df1-9539-258fea4ced0a",
 "3be93ed0-93ac-49a8-a0d6-ee7259161e3a",
+"3c550e6c-200a-41cd-9669-972e924cbea2",
 "3c5ed78f-7505-4cf6-a5c8-35e4e0a9c2a1",
 "3c751bf9-5905-4c66-ab9a-450b4e741fc4",
 "3ca28853-231d-4b48-bea6-435d0279a5d2",
@@ -4422,6 +4406,7 @@
 "569931ac-e0c8-437d-af92-78916b098651",
 "56cc2419-bef9-4ed5-abe8-3749eed604a8",
 "56dd7ba0-62d6-4f58-8f86-60018ba59633",
+"56e05473-6901-4af3-a372-6e9e7284fc98",
 "57362f93-c16c-41c7-9832-4f54d0e63fb9",
 "57825273-f524-44d1-a720-f8194d3682d7",
 "5795c3b4-62d3-4d0a-b835-b28940422d0a",
@@ -5146,6 +5131,7 @@
 "aa8b7965-dee6-4430-980b-0131a0a90bf1",
 "aac529f0-d2fc-40cb-9b09-865ec70de860",
 "aac9f0d2-80a0-4f60-affe-055378ad1c3f",
+"aae33c88-2713-44b9-994a-1174683a1366",
 "aafec783-2c6c-4722-8b96-c5348389d9a4",
 "ab2c277d-fb7f-4489-9362-8b3564df12d4",
 "ab59bf24-63d2-427c-97de-cd6ca1bce1d1",
@@ -5585,6 +5571,7 @@
 "e1adf800-09cd-4234-9b9c-581a1c28057f",
 "e1cc97b9-c458-4779-9663-6edc8bd25fb1",
 "e1ccdd9a-f65a-4b43-837e-850e17110ccc",
+"e1cfd3cd-cff5-42cf-9380-db792848ce74",
 "e1dbf8a8-8a37-4417-8982-0d3c80e0afe7",
 "e2055e60-f13a-4414-8e8d-47756f8eac5c",
 "e205b607-3cc4-40f8-af29-930925cdf130",
@@ -8457,9 +8444,22 @@
 "wd:badgermeter.wd5/US_CareerSite": [
 "https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645"
 ],
+"wd:bah.wd1/Confidential": [],
+"wd:bah.wd1/bah_jobs": [
+"https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
+],
 "wd:bannerhealth.wd108/Careers": [],
 "wd:bci.wd10/BCI_Careers": [],
 "wd:bdc.wd10/BDC_Careers": [],
+"wd:blackrock.wd1/BlackRock_Early_Careers_Program": [
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/Mexico-City-Mexico/XMLNAME-2027-Operating-Platform-Intern-Mexico_R265183",
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"
+],
+"wd:blackrock.wd1/BlackRock_Professional": [],
+"wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": [
+"https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846"
+],
 "wd:broadcom.wd1/External_Career": [],
 "wd:buildertrend.wd108/External_Careers": [],
 "wd:capitalone.wd12/Capital_One": [
@@ -8532,20 +8532,31 @@
 "wd:disney.wd5/disneycareer": [],
 "wd:disney.wd5/disneycareerdc": [],
 "wd:empower.wd12/PanAgora": [],
+"wd:ensemblehp.wd5/ensemblehealthpartnerscareers": [],
 "wd:equifax.wd5/UR_External": [
 "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081",
 "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964",
 "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/USIS-Technology-Intern_J00178784"
 ],
+"wd:equinix.wd1/External": [],
 "wd:erickson.wd108/External": [],
 "wd:expedia.wd108/search": [],
 "wd:firstnational.wd12/fnbocareers": [],
 "wd:fondsftq.wd10/sitecarriere_externe": [],
+"wd:fox.wd1/Domestic": [
+"https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966",
+"https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-News-Media-Internship-Program---Data-Analytics---New-York_R50033981",
+"https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-Technology-Internship-Program---New-York--NY_R50033968",
+"https://fox.wd1.myworkdayjobs.com/Domestic/job/USA---AZ---Tempe---2010-E-Centennial-Cir/Summer-2027-FOX-Technology-Internship-Program---Tempe--AZ_R50033969-1",
+"https://fox.wd1.myworkdayjobs.com/Domestic/job/USA---AZ---Tempe---2010-E-Centennial-Cir/Summer-and-Fall-2027-FOX-Technology-Internship-Program---Live-Sports-Virtual-Enhancement-Operator_R50033973"
+],
 "wd:freight.wd108/FXF_External_Career_Site": [],
 "wd:fticonsulting.wd108/FTIConsultingCareers": [
 "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Brussels-Belgium/XMLNAME-2027-Intern--Technology--Media-and-Telecom---Strategic-Communications_JR260897"
 ],
 "wd:fticonsulting.wd108/FTIConsultingCareersPrivate": [],
+"wd:ghr.wd1/us-emplsv": [],
+"wd:gilead.wd1/gileadcareers": [],
 "wd:giro.wd10/GIRO": [],
 "wd:greatamerica.wd12/greatamericacareers": [],
 "wd:greyco.wd108/GTI": [
@@ -8554,8 +8565,19 @@
 "wd:hmhw.wd12/hmh_careers": [],
 "wd:hq.wd12/Securian_External": [],
 "wd:huntington.wd12/HNBcareers": [],
+"wd:igsenergy.wd1/IGS": [],
 "wd:imh.wd108/IntermountainCareers": [],
 "wd:insperity.wd12/NSP": [],
+"wd:intel.wd1/external": [
+"https://intel.wd1.myworkdayjobs.com/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+"https://intel.wd1.myworkdayjobs.com/external/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481",
+"https://intel.wd1.myworkdayjobs.com/external/job/Malaysia-Penang/Foundry-APAC-Debug-and-Failure-Analysis-Technology-Development-Fault-Isolation-Intern_JR0289614",
+"https://intel.wd1.myworkdayjobs.com/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837",
+"https://intel.wd1.myworkdayjobs.com/external/job/PRC-Shenzhen/AI-intern_JR0289828",
+"https://intel.wd1.myworkdayjobs.com/external/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478",
+"https://intel.wd1.myworkdayjobs.com/external/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220",
+"https://intel.wd1.myworkdayjobs.com/external/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982"
+],
 "wd:investquebec.wd10/ext": [],
 "wd:keyera.wd10/Keyera_Careers": [],
 "wd:kla.wd1/Search": [
@@ -8589,7 +8611,48 @@
 "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698"
 ],
+"wd:kla.wd1/UR": [
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Reliability-Intern_2642011",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794"
+],
+"wd:kla.wd1/annarbor": [
+"https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1"
+],
 "wd:kohls.wd504/kohlscareers": [],
+"wd:marvell.wd1/MarvellCareers2": [
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/CH---Adliswil/Materials-and-Reliability-Engineering-Intern_2605195",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989"
+],
 "wd:maryfreebed.wd12/mfb": [
 "https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/IT-Intern---Summer-2027_JB103360"
 ],
@@ -8623,6 +8686,61 @@
 ],
 "wd:primient.wd1/External_Careers": [],
 "wd:psecu.wd12/PSECU": [],
+"wd:pwc.wd3/Global_Campus_Careers": [
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia---Viale-Duca-dAosta/Intern---Technology-Trust---Milano_678350WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Cloud-Engineering-Intern_685361WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Dublin/Dublin-Technology-Consulting-Summer-Intern-2027_777478WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/FY-27---Intern---External-Communications--Website-_742784WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Intern---External-Communications--Website-_688645WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Assurance--Data-CoE---March-2027-Intake-_771803WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Business---Technology-Consultant---Insurance---INTERNSHIP---Milano_647268WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Business---Technology-Consultant--Financial-Services----INTERNSHIP---Milano--ADV-_647514WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Business---Technology-Junior-Consultant---Milano---INTERNSHIP_608946WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Cloud-Architect-Intern---Milano_768771WD-1",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Cloud-Infrastructure-Intern---Milano_767954WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Data---AI-Consultant---INTERNSHIP---Milano_604836WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Digital-Process---Hyperautomation-Intern---Ambito-Low-Code-Developer---Milano---Financial-Services_651325WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/IT-Project-Management---INTERNSHIP---Milano--CNS-_606394WD-1",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Intern-Technology-EPM--Private-sector----Milano--ADV-_606778WD-1",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/RPA-Developer-Intern---Milano--DIG-_669071WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Strategy----Business-Strategy-focus-Consumer--Retail--Technology-and-Healthcare-Intern---Milano_772931WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Nicosia/XMLNAME-2027-Summer-Internship-Programme--Nicosia---Limassol-_776838WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Prague/Data-Analyst---Intern---Financial-Crime-team_768785WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rubano/Business---Technology-Junior-Consultant---Rubano---INTERNSHIP_608949WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rubano/Intern-Technology-EPM--Private-sector----Rubano--ADV-_607130WD-2",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rubano/Technology-EPM-Junior-Consultant---Internship---Rubano--Padova-_702780WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Shanghai/FY22-Junior-Software-Engineer---CS-ORCL-WD-technical-intern-SH-_280979WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Finance---Finance-Data---Systems-Off-Cycle-Internship--Jan---Jun-27-_742322WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Finance---Finance-Data---Systems-Off-Cycle-Internship--Jul---Dec-27-_777406WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---AI-Factory-Data-Scientist-Off-Cycle-Internship--Jul---Dec-27-_777043WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---Program-Management--AI-Hub--Off-Cycle-Internship--Jan---Jun-27-_766566WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--Jan---Jun-27-_779281WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779282WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779265WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779278WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779279WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779280WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Mid-Year-Internship--May-to-July-2027-_779257WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Off-Cycle-Internship--July-to-December-2027-_779258WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Business-Solutions--ServiceNow--Off-Cycle-Internship--Jan---Jun-27-_742326WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Business-Solutions--ServiceNow--Off-Cycle-Internship--Jul---Dec-27-_777383WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---End-User-Device-Management-Poly-Internship--Mar---Aug-27-_742329WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Service-Delivery-Off-Cycle-Internship--Jan---Jun-27-_750054WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Service-Delivery-Off-Cycle-Internship--Jul---Dec-27-_777382WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jan---Jun-27-_742370WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jul---Dec-27-_777380WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Risk-Services---Cybersecurity-Testing-Internship--Jul---Dec-27-_777045WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Digital-Tax--Business-Data-Analytics--Off-Cycle-Internship--Jan---Jun-27-_743507WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Digital-Tax--Computer-Science--Poly-Internship--Mar---Aug-27-_743518WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Digital-Tax--Data-Scientist--Off-Cycle-Internship--Jan---Jun-27-_743516WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Digital-Tax--Data-Scientist--Off-Cycle-Internship--Jul---Dec-26-_696432WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Treviso/Advisory-Intern-Consultant---Technology-EPM---EST--Treviso--Rubano--Verona-_610467WD",
+"https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Treviso/Technology-EPM-Junior-Consultant---Treviso---Internship---Private-Sector_651627WD"
+],
 "wd:pwc.wd3/Global_Experienced_Careers": [
 "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Applied-AI---UI-UX-Intern_553133WD",
 "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Cyber-Security-Summer-Internship_738819WD",
@@ -10396,7 +10514,8 @@
 "feed:simplify": "2026-12-31"
 },
 "baird|financedataanalyticsintern": {
-"feed:simplify": "2026-12-31"
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
 },
 "baird|itaiautomationintern": {
 "feed:simplify": "2026-12-31"
@@ -10720,6 +10839,15 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"blackrock|2027cunysophomoreinternshipprogramtechnologydataanalyticsmodelingnewyork": {
+"career page": "2026-12-31"
+},
+"blackrock|2027cunysophomoreinternshipprogramtechnologysoftwareengineeringnewyork": {
+"career page": "2026-12-31"
+},
+"blackrock|2027operatingplatforminternmexico": {
+"career page": "2026-12-31"
+},
 "blackrock|cunysophomoreinterntechnologydataanalyticsmodeling": {
 "feed:simplify": "2026-12-31"
 },
@@ -10758,8 +10886,12 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"bloomberg|engineeringinternaienablement": {
+"career page": "2026-12-31"
+},
 "bloomberg|engineerinternaienablement": {
-"feed:simplify": "2026-12-31"
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
 },
 "blue cross and blue shield of kansas|cybersecurityiamintern": {
 "feed:vansh": "2026-12-31"
@@ -10848,6 +10980,9 @@
 },
 "booz allen|softwaredeveloperinterngames": {
 "feed:vansh": "2026-12-31"
+},
+"booz allen|softwareengineerintern": {
+"career page": "2026-12-31"
 },
 "booz allen|systemsengineerintern": {
 "feed:vansh": "2026-12-31"
@@ -11017,6 +11152,9 @@
 },
 "brooks running|runresearchdatascienceintern": {
 "feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
+},
+"brown brown insurance|technologysolutionsintern": {
 "feed:vansh": "2026-12-31"
 },
 "bruce power|dataanalyticsdevelopmentstudentintern": {
@@ -12696,6 +12834,9 @@
 "dalio family office|dataintern": {
 "feed:vansh": "2026-12-31"
 },
+"dalio family office|itdatainternsummer2027": {
+"feed:simplify": "2026-12-31"
+},
 "dallas fort worth international airport|undergraduateinternenterprisedataanalytics": {
 "feed:simplify": "2026-12-31"
 },
@@ -13395,13 +13536,13 @@
 "feed:simplify": "2026-12-31"
 },
 "equifax|dataanalyticsintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "equifax|technologyintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "equifax|usistechnologyintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "equipment controls|dataaianalyticsintern": {
 "feed:simplify": "2026-12-31"
@@ -13802,6 +13943,21 @@
 "found energy|dataengineercoop": {
 "career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
+},
+"fox|summer2027foxnewsmediainternshipprogramdataanalyticsnewyork": {
+"career page": "2026-12-31"
+},
+"fox|summer2027foxtechnologyinternshipprogramlosangelesca": {
+"career page": "2026-12-31"
+},
+"fox|summer2027foxtechnologyinternshipprogramnewyorkny": {
+"career page": "2026-12-31"
+},
+"fox|summer2027foxtechnologyinternshipprogramtempeaz": {
+"career page": "2026-12-31"
+},
+"fox|summerandfall2027foxtechnologyinternshipprogramlivesportsvirtualenhancementoperator": {
+"career page": "2026-12-31"
 },
 "fox|technologyintern": {
 "feed:vansh": "2026-12-31"
@@ -15267,11 +15423,33 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"intel|aiintern": {
+"career page": "2026-12-31"
+},
 "intel|aisoftwareengineerintern": {
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-29"
+},
+"intel|compilerdevelopmentintern": {
+"career page": "2026-12-31"
+},
+"intel|compilerengineeringgraduateintern": {
+"career page": "2026-12-31"
 },
 "intel|compilerengineeringintern": {
 "feed:simplify": "2026-12-31"
+},
+"intel|foundryapacdebugandfailureanalysistechnologydevelopmentfaultisolationintern": {
+"career page": "2026-12-31"
+},
+"intel|internsoftwareqatestengineer": {
+"career page": "2026-12-31"
+},
+"intel|researchscientistinterngraphicsmlmfd": {
+"career page": "2026-12-31"
+},
+"intel|softwareengineeringintern": {
+"career page": "2026-12-31"
 },
 "intel|softwareengineerintern": {
 "feed:vansh": "2026-12-31"
@@ -15752,24 +15930,24 @@
 "feed:simplify": "2026-12-31"
 },
 "kla|aimlengineeringinternmodelevaluationscalabilityagenticai": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|aimlengineerinternship": {
 "career page": "2026-12-29"
 },
 "kla|aimlsoftwareengineerintern": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
 },
 "kla|algorithmengineeringintern": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
 },
 "kla|algorithmengineeringinternaicomputervisionsoftwareengineering": {
 "career page": "2026-12-29"
 },
 "kla|algorithmengineeringinterngpucuda": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "kla|algorithmengineerinterngpucuda": {
@@ -15780,49 +15958,54 @@
 "feed:simplify": "2026-12-31"
 },
 "kla|computervisionmachinelearningintern": {
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
 },
 "kla|edgeaismartsensorsintern": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
 },
 "kla|engineeringaianalyticsforroboticsintern": {
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "kla|installationopexinternsystemsmodernizationaianalytics": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|internshipmachinelearningaiinternphysicsinformedmodelingofwafershapeandbondinginducedoverlay": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|machinelearningaiinternphysicsinformedmodelingofwafershapeand": {
 "feed:simplify": "2026-12-31"
 },
 "kla|machinelearningengineerintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
+},
+"kla|materialssciencedataanalyticsrdintern": {
+"career page": "2026-12-31"
 },
 "kla|mechatronicssystemsengineeringinternship": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|opticalsystemsengineeringintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|reliabilityintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|softwareapplicationsengineeringintern": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "kla|softwareapplicationsengineerintern": {
 "feed:simplify": "2026-12-31"
 },
 "kla|softwareengineeraimlintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|softwareengineeringintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|softwareengineeringinternaimlfordiagnosticscalibration": {
 "feed:vansh": "2026-12-31"
@@ -15831,12 +16014,13 @@
 "feed:vansh": "2026-12-31"
 },
 "kla|softwareengineeringinterncunix": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|softwareengineeringinterntoolinganalyticsautomation": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|softwareengineerintern": {
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
@@ -15848,20 +16032,21 @@
 "feed:vansh": "2026-12-31"
 },
 "kla|softwareintern": {
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "kla|softwarequalityengineeringintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|systemengineeringintern": {
-"career page": "2026-12-29"
+"career page": "2026-12-31"
 },
 "kla|systemengineerintern": {
 "feed:simplify": "2026-12-31"
 },
 "kla|systemsengineeringintern": {
-"career page": "2026-12-29",
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31"
 },
 "klick|associatedatasolutionsconsultantintern": {
@@ -16725,11 +16910,29 @@
 "marvell|aiinfrastructureengineerintern": {
 "feed:simplify": "2026-12-31"
 },
+"marvell|aiinfrastructureengineerinternmssummer2027": {
+"career page": "2026-12-31"
+},
 "marvell|appliedaimlresearchscientistintern": {
 "feed:simplify": "2026-12-31"
 },
+"marvell|appliedaimlresearchscientistinternmssummer2027": {
+"career page": "2026-12-31"
+},
+"marvell|machinelearningengineerinternbsmssummer2027": {
+"career page": "2026-12-31"
+},
+"marvell|materialsandreliabilityengineeringintern": {
+"career page": "2026-12-31"
+},
 "marvell|securityverificationvalidationengineerintern": {
 "feed:vansh": "2026-12-31"
+},
+"marvell|securityverificationvalidationengineerinternbssummer2027": {
+"career page": "2026-12-31"
+},
+"marvell|softwareengineerinternmastersdegree": {
+"career page": "2026-12-31"
 },
 "mary free bed rehabilitation hospital|itintern": {
 "feed:vansh": "2026-12-31"
@@ -17128,6 +17331,7 @@
 "feed:vansh": "2026-12-31"
 },
 "midland scientific|agenticaideveloperintern": {
+"feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "midland states bank|associatesolutionsengineerinterndatawarehouse": {
@@ -18913,10 +19117,70 @@
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
+"pwc|advisoryinternconsultanttechnologyepmesttrevisorubanoverona": {
+"career page": "2026-12-31"
+},
+"pwc|businesstechnologyconsultantfinancialservicesinternshipmilanoadv": {
+"career page": "2026-12-31"
+},
+"pwc|businesstechnologyconsultantinsuranceinternshipmilano": {
+"career page": "2026-12-31"
+},
+"pwc|businesstechnologyjuniorconsultantmilanointernship": {
+"career page": "2026-12-31"
+},
+"pwc|businesstechnologyjuniorconsultantrubanointernship": {
+"career page": "2026-12-31"
+},
+"pwc|cloudarchitectinternmilano": {
+"career page": "2026-12-31"
+},
+"pwc|cloudinfrastructureinternmilano": {
+"career page": "2026-12-31"
+},
+"pwc|consultingcloudcloudengineeringdataanalyticsmidyearinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|consultingcloudcloudengineeringdataanalyticsoffcycleinternshipjulytodecember2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingcyberconsultingmidyearinternshipmaytojuly2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingcyberconsultingoffcycleinternshipjulytodecember2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingdatacloudengineeringdataanalyticsmidyearinternshipmaytojuly2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingdatacloudengineeringdataanalyticsoffcycleinternshipjulytodecember2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingiotcloudengineeringdataanalyticsmidyearinternshipmaytojuly2027": {
+"career page": "2026-12-31"
+},
+"pwc|consultingiotcloudengineeringdataanalyticsoffcycleinternshipjulytodecember2027": {
+"career page": "2026-12-31"
+},
+"pwc|dataaiconsultantinternshipmilano": {
+"career page": "2026-12-31"
+},
+"pwc|dataanalystinternfinancialcrimeteam": {
+"career page": "2026-12-31"
+},
 "pwc|dataengineeringinternstateandlocaltaxsalt": {
 "feed:vansh": "2026-12-31"
 },
+"pwc|digitalprocesshyperautomationinternambitolowcodedevelopermilanofinancialservices": {
+"career page": "2026-12-31"
+},
+"pwc|dublintechnologyconsultingsummerintern2027": {
+"career page": "2026-12-31"
+},
 "pwc|eticappliedaiuiuxintern": {
+"career page": "2026-12-31"
+},
+"pwc|eticcloudengineeringintern": {
 "career page": "2026-12-31"
 },
 "pwc|eticcybersecurityinternship": {
@@ -18931,13 +19195,109 @@
 "pwc|eticsummerinternshipappliedai": {
 "career page": "2026-12-31"
 },
+"pwc|financefinancedatasystemsoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|financefinancedatasystemsoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|fy22juniorsoftwareengineercsorclwdtechnicalinternsh": {
+"career page": "2026-12-31"
+},
+"pwc|fy27internexternalcommunicationswebsite": {
+"career page": "2026-12-31"
+},
+"pwc|globaltechnologysolutionsbusinesssolutionsservicenowoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|globaltechnologysolutionsbusinesssolutionsservicenowoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|globaltechnologysolutionsenduserdevicemanagementpolyinternshipmaraug27": {
+"career page": "2026-12-31"
+},
+"pwc|globaltechnologysolutionsservicedeliveryoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|globaltechnologysolutionsservicedeliveryoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|internassurancedatacoemarch2027intake": {
+"career page": "2026-12-31"
+},
+"pwc|internexternalcommunicationswebsite": {
+"career page": "2026-12-31"
+},
 "pwc|internriskitauditmilanoots": {
+"career page": "2026-12-31"
+},
+"pwc|interntechnologyepmprivatesectormilanoadv": {
+"career page": "2026-12-31"
+},
+"pwc|interntechnologyepmprivatesectorrubanoadv": {
+"career page": "2026-12-31"
+},
+"pwc|interntechnologytrustmilano": {
+"career page": "2026-12-31"
+},
+"pwc|itprojectmanagementinternshipmilanocns": {
+"career page": "2026-12-31"
+},
+"pwc|networkinformationsecurityoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|networkinformationsecurityoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|operationsandchangemanagementdataanalystoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|riskservicesaifactorydatascientistoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|riskservicescybersecuritytestinginternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|riskservicesprogrammanagementaihuboffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|riskservicesriskaiservicesoffcycleinternshipjuldec27": {
+"career page": "2026-12-31"
+},
+"pwc|rpadeveloperinternmilanodig": {
+"career page": "2026-12-31"
+},
+"pwc|sapsecurityinternbresciaots": {
+"career page": "2026-12-31"
+},
+"pwc|strategybusinessstrategyfocusconsumerretailtechnologyandhealthcareinternmilano": {
+"career page": "2026-12-31"
+},
+"pwc|taxdigitaltaxbusinessdataanalyticsoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|taxdigitaltaxcomputersciencepolyinternshipmaraug27": {
+"career page": "2026-12-31"
+},
+"pwc|taxdigitaltaxdatascientistoffcycleinternshipjanjun27": {
+"career page": "2026-12-31"
+},
+"pwc|taxdigitaltaxdatascientistoffcycleinternshipjuldec26": {
 "career page": "2026-12-31"
 },
 "pwc|taxtechnologyenableddeliverycoopnoncpa": {
 "feed:simplify": "2026-12-31"
 },
 "pwc|technologyepmjuniorconsultantinternshiprubanopadova": {
+"career page": "2026-12-31"
+},
+"pwc|technologyepmjuniorconsultanttrevisointernshipprivatesector": {
+"career page": "2026-12-31"
+},
+"pwc|xmlname2027cybertechconsultingsummerinternshipcork": {
+"career page": "2026-12-31"
+},
+"pwc|xmlname2027summerinternshipprogrammenicosialimassol": {
 "career page": "2026-12-31"
 },
 "pylon|softwareengineerintern": {
@@ -19934,7 +20294,8 @@
 "feed:simplify": "2026-12-31"
 },
 "rtx|engineerinternagilesoftwaredevelopment": {
-"feed:simplify": "2026-12-31"
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
 },
 "rtx|networkingandmachinelearningresearchintern": {
 "feed:vansh": "2026-12-31"
@@ -20638,6 +20999,9 @@
 "siemens|interncommercialdataanalytics": {
 "career page": "2026-12-29"
 },
+"siemens|processdataqualityintern": {
+"career page": "2026-12-31"
+},
 "siemens|researchinternmachinelearningforelectronicsdesignautomation": {
 "career page": "2026-12-29"
 },
@@ -21189,6 +21553,9 @@
 "state of iowa|dataanalyticsandvisualizationintern": {
 "feed:simplify": "2026-12-31"
 },
+"state of iowa|engineeringdataanalyticsintern": {
+"feed:simplify": "2026-12-31"
+},
 "state of north carolina|wncrecoverygrantsprogramdataanalysisprogramevaluationintern": {
 "career page": "2026-12-29"
 },
@@ -21342,7 +21709,8 @@
 "feed:simplify": "2026-12-31"
 },
 "sweetwater|dataproductsintern": {
-"feed:simplify": "2026-12-31"
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
 },
 "swiss re|clientdatamanagementintern": {
 "feed:vansh": "2026-12-31"
@@ -21767,6 +22135,7 @@
 "feed:vansh": "2026-12-31"
 },
 "the church of jesus christ of latter day saints|datascientistintern": {
+"feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "the clearing house|dataaiintern": {
@@ -23013,19 +23382,19 @@
 "feed:vansh": "2026-12-31"
 },
 "trace3|cloudfinopsconsultingintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "trace3|securityintern": {
-"career page": "2026-12-30",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "trace3|softwareengineerintern": {
-"career page": "2026-12-30",
+"career page": "2026-12-31",
 "feed:simplify": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "trace3|workplaceaiintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "tradeweb|datamanagementintern": {
 "feed:simplify": "2026-12-31",
@@ -23051,10 +23420,10 @@
 "feed:simplify": "2026-12-31"
 },
 "transmarket group|algorithmictraderintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "transmarket group|devopssreintern": {
-"career page": "2026-12-30",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "transtech group|businessdataanalystinternaifabric": {
@@ -23145,6 +23514,13 @@
 "ttp|summerinternshipcyberaiconsultant2027": {
 "career page": "2026-12-31"
 },
+"tucson electric power|enterprisedataanalyticsinterninformationsystems": {
+"feed:simplify": "2026-12-31",
+"feed:vansh": "2026-12-31"
+},
+"tucson electric power|studentinternisenterprisedataanalytics": {
+"feed:simplify": "2026-12-31"
+},
 "twg global|aiengineeringintern": {
 "feed:vansh": "2026-12-31"
 },
@@ -23174,7 +23550,7 @@
 "feed:simplify": "2026-12-31"
 },
 "two six technologies|securityoperationsintern": {
-"career page": "2026-12-30",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "tyler technologies|devopsengineerintern": {
@@ -23346,20 +23722,20 @@
 "feed:vansh": "2026-12-31"
 },
 "usafacts|aiproductintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "usafacts|aisoftwareengineeringintern": {
-"career page": "2026-12-30",
+"career page": "2026-12-31",
 "feed:vansh": "2026-12-31"
 },
 "usafacts|datastorytellingintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "usafacts|graduateresearchanddataanalystintern": {
 "feed:simplify": "2026-12-31"
 },
 "usafacts|graduateresearchdataanalystintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "uta|datareportingandanalyticsintern": {
 "career page": "2026-12-29",
@@ -23420,16 +23796,16 @@
 "feed:vansh": "2026-12-31"
 },
 "varda space|cybersecurityinternshipsummer2027": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "varda space|flightsoftwareintern": {
 "feed:simplify": "2026-12-31"
 },
 "varda space|flightsoftwareinternshipsummer2027": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "varda space|sitereliabilityinternshipsummer2027": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "varian|researchinterncomputervisionandroboticsforinterventionalai": {
 "feed:vansh": "2026-12-31"
@@ -23532,7 +23908,7 @@
 "feed:simplify": "2026-12-31"
 },
 "vestmark|cloudengineercoop": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "veterans united home loans|softwareengineerintern": {
 "feed:vansh": "2026-12-31"
@@ -23593,10 +23969,10 @@
 "feed:vansh": "2026-12-31"
 },
 "voyager technologies|2027softwareengineeringintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "voyager technologies|2027systemsengineeringintern": {
-"career page": "2026-12-30"
+"career page": "2026-12-31"
 },
 "voyager technologies|softwareengineeringintern": {
 "feed:vansh": "2026-12-31"
