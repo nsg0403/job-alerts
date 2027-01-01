@@ -1,16 +1,16 @@
 {
 "checked": {
-"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:career.mlp.com/mlp.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:careers.qualcomm.com/qualcomm.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:eaton.eightfold.ai/eaton.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-01T02:34:04.299158+00:00",
-"ef:paypal.eightfold.ai/paypal.com": "2027-01-01T02:34:04.299158+00:00",
-"site:microsoft": "2026-12-31T21:47:09.123947+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:career.mlp.com/mlp.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:careers.qualcomm.com/qualcomm.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2027-01-01T10:51:29.585644+00:00",
+"site:microsoft": "2027-01-01T10:51:29.585644+00:00",
 "wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
-"wd:accenture.wd103/AvanadeCareers": "2027-01-01T02:34:04.299158+00:00",
+"wd:accenture.wd103/AvanadeCareers": "2027-01-01T10:51:29.585644+00:00",
 "wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
 "wd:aero.wd5/external": "2026-12-29T09:19:45.232507+00:00",
 "wd:aimco.wd10/AIMCoCareers": "2026-12-29T01:52:25.762785+00:00",
@@ -29,18 +29,18 @@
 "wd:blackrock.wd1/BlackRock_Professional": "2026-12-31T07:07:48.597515+00:00",
 "wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
 "wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
-"wd:capitalone.wd12/Capital_One": "2027-01-01T02:34:04.299158+00:00",
+"wd:capitalone.wd12/Capital_One": "2027-01-01T10:51:29.585644+00:00",
 "wd:cibc.wd3/search": "2026-12-30T03:22:13.400453+00:00",
 "wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:crowdstrike.wd5/crowdstrikecareers": "2026-12-30T11:09:26.408599+00:00",
-"wd:crowe.wd12/external_careers": "2027-01-01T02:34:04.299158+00:00",
+"wd:crowe.wd12/external_careers": "2027-01-01T10:51:29.585644+00:00",
 "wd:disney.wd5/disneycareer": "2026-12-30T18:40:22.896316+00:00",
 "wd:disney.wd5/disneycareerdc": "2026-12-30T18:40:22.896316+00:00",
 "wd:ensemblehp.wd5/ensemblehealthpartnerscareers": "2026-12-31T07:07:48.597515+00:00",
 "wd:equifax.wd5/UR_External": "2026-12-31T07:07:48.597515+00:00",
 "wd:equinix.wd1/External": "2026-12-31T07:07:48.597515+00:00",
-"wd:expedia.wd108/search": "2027-01-01T02:34:04.299158+00:00",
+"wd:expedia.wd108/search": "2027-01-01T10:51:29.585644+00:00",
 "wd:fox.wd1/Domestic": "2026-12-31T07:07:48.597515+00:00",
 "wd:ghr.wd1/us-emplsv": "2026-12-31T07:07:48.597515+00:00",
 "wd:gilead.wd1/gileadcareers": "2026-12-31T07:07:48.597515+00:00",
@@ -51,26 +51,22 @@
 "wd:kla.wd1/annarbor": "2026-12-31T07:07:48.597515+00:00",
 "wd:kohls.wd504/kohlscareers": "2026-12-31T00:24:00.482637+00:00",
 "wd:marvell.wd1/MarvellCareers2": "2026-12-31T07:07:48.597515+00:00",
-"wd:mutualofomaha.wd108/External": "2027-01-01T02:34:04.299158+00:00",
-"wd:my7elevenhr.wd12/Careers": "2027-01-01T02:34:04.299158+00:00",
-"wd:postman.wd108/careers": "2027-01-01T02:34:04.299158+00:00",
+"wd:mutualofomaha.wd108/External": "2027-01-01T10:51:29.585644+00:00",
+"wd:my7elevenhr.wd12/Careers": "2027-01-01T10:51:29.585644+00:00",
+"wd:postman.wd108/careers": "2027-01-01T10:51:29.585644+00:00",
 "wd:pwc.wd3/Global_Campus_Careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:pwc.wd3/Global_Experienced_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:pwc.wd3/US_Entry_Level_Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2027-01-01T02:34:04.299158+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2027-01-01T02:34:04.299158+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-01T02:34:04.299158+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2027-01-01T10:51:29.585644+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2027-01-01T10:51:29.585644+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-01T10:51:29.585644+00:00",
 "wd:sec.wd3/Samsung_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
-"wd:walmart.wd504/WalmartExternal": "2026-12-30T18:40:22.896316+00:00",
+"wd:walmart.wd504/WalmartExternal": "2027-01-01T10:51:29.585644+00:00",
 "wd:zebra.wd501/Zebra_careers": "2027-01-01T02:34:04.299158+00:00"
 },
 "failing": {
-"site:microsoft": {
-"since": "2027-01-01T02:34:04.299158+00:00",
-"told": false
-},
 "wd:adobe.wd5/external_experienced": {
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
@@ -89,7 +85,7 @@
 },
 "wd:asml.wd3/asmlext1": {
 "since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
+"told": true
 },
 "wd:autodesk.wd1/Ext": {
 "since": "2026-12-29T17:29:33.756088+00:00",
@@ -245,7 +241,7 @@
 },
 "wd:kohls.wd504/kohlscareers": {
 "since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
+"told": true
 },
 "wd:liveramp.wd5/LiveRampCareers": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -325,11 +321,11 @@
 },
 "wd:pwc.wd3/Global_Experienced_Careers": {
 "since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
+"told": true
 },
 "wd:pwc.wd3/US_Entry_Level_Careers": {
 "since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
+"told": true
 },
 "wd:rakuten.wd1/RakutenAdvertising": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -341,7 +337,7 @@
 },
 "wd:sec.wd3/Samsung_Careers": {
 "since": "2026-12-31T07:07:48.597515+00:00",
-"told": false
+"told": true
 },
 "wd:shawinc.wd1/External": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -395,10 +391,6 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
-"wd:walmart.wd504/WalmartExternal": {
-"since": "2026-12-31T00:24:00.482637+00:00",
-"told": true
-},
 "wd:wexinc.wd5/WEXInc": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
@@ -407,12 +399,16 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
+"wd:zebra.wd501/Zebra_careers": {
+"since": "2027-01-01T10:51:29.585644+00:00",
+"told": false
+},
 "wd:zillow.wd5/Zillow_Group_External": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 }
 },
-"others_checked": "2027-01-01T02:34:04.299158+00:00",
+"others_checked": "2027-01-01T10:51:29.585644+00:00",
 "partial": [
 "wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC",
@@ -3232,6 +3228,7 @@
 "c5469abf-d473-4838-abe5-418cf42238c6",
 "c54fb2a9-d765-4bca-af78-7370ae7da11f",
 "c5774094-54c2-4d78-bb91-86ec4d8cb4a7",
+"c593c83f-767e-418e-a4c1-2099e353db44",
 "c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
 "c5bcaff5-1302-4347-b789-f3393583e183",
 "c5bd1b3f-c4a1-4606-b687-e4afcc112363",
@@ -9107,6 +9104,9 @@
 "career page": "2027-01-01"
 },
 "addepar|softwareengineerintern": {
+"feed:simplify": "2027-01-01"
+},
+"adidas|aiautomationengineeringinternsoftwareengineering": {
 "feed:simplify": "2027-01-01"
 },
 "adobe|2027internaiarchitecture": {
@@ -17330,32 +17330,32 @@
 "feed:vansh": "2027-01-01"
 },
 "microsoft|appliedsciencesintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|appliedscientistintern": {
 "feed:simplify": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "microsoft|appliedscientistinternaiagentsafety": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|appliedscientistinternconversationalagents": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|appliedscientistinternmultipersontracking": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|appliedscientistinternrobustmultipersondetection": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|appliedscientistinternshipopportunitiesturing": {
 "career page": "2026-12-31"
 },
 "microsoft|appliedscientistinternspokenlanguagetextgeneration": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|appliedscientistinternturing": {
 "feed:vansh": "2027-01-01"
@@ -17364,49 +17364,49 @@
 "feed:vansh": "2027-01-01"
 },
 "microsoft|researchinternaiagentsllmefficiencygpuoptimization": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternaiassistedhardwaredesignandsecurity": {
 "career page": "2026-12-31",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|researchinternaifordigitalfabricationmodelsmaterialsandmachines": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|researchinternaiframeworks": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternaigpuoptimizationforinference": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
 },
 "microsoft|researchinternaimachinelearningnumericsefficiency": {
 "feed:vansh": "2027-01-01"
 },
 "microsoft|researchinternaisystemarchitecturemodelingandperformance": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternaisystemsarchitecturecodesign": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternalgorithmsforinferenceacceleration": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternalgorithmsgroupgenerativemodeling": {
 "feed:simplify": "2027-01-01"
 },
 "microsoft|researchinterncompilerandruntimeoptimizationofllminference": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinterndataacceleratorpathfinding": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternefficientai": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|researchinternmsraiinteractionandlearning": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|securityassuranceintern": {
 "feed:vansh": "2027-01-01"
@@ -17415,13 +17415,13 @@
 "feed:vansh": "2027-01-01"
 },
 "microsoft|securityresearchinternshipopportunities": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|securityresearchinternspearteam": {
 "feed:vansh": "2027-01-01"
 },
 "microsoft|softwareengineeringintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "microsoft|softwareengineerintern": {
@@ -17450,7 +17450,7 @@
 "feed:vansh": "2027-01-01"
 },
 "microsoft|softwareengineerinternshipopportunitiesigniteprogramforpeoplewithdisabilities": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "microsoft|softwareengineerinternteamworkexperiences": {
 "feed:vansh": "2027-01-01"
@@ -21194,7 +21194,7 @@
 "feed:vansh": "2027-01-01"
 },
 "siemens|strategicstudentprogramaisoftwaredevelopmentinterntisummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "siemens|strategicstudentprogramdigitalenterprisesoftwareapplicationsintern": {
 "feed:vansh": "2027-01-01"
@@ -21218,7 +21218,7 @@
 "feed:vansh": "2027-01-01"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternlcssummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsimstssummer2027": {
 "career page": "2026-12-31"
@@ -23521,19 +23521,19 @@
 "feed:vansh": "2027-01-01"
 },
 "trace3|cloudfinopsconsultingintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "trace3|securityintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "trace3|softwareengineerintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "trace3|workplaceaiintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "tradeweb|datamanagementintern": {
 "feed:simplify": "2027-01-01",
@@ -23559,10 +23559,10 @@
 "feed:simplify": "2027-01-01"
 },
 "transmarket group|algorithmictraderintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "transmarket group|devopssreintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "transtech group|businessdataanalystinternaifabric": {
@@ -23692,7 +23692,7 @@
 "feed:simplify": "2027-01-01"
 },
 "two six technologies|securityoperationsintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "tyler technologies|devopsengineerintern": {
@@ -23868,20 +23868,20 @@
 "feed:vansh": "2027-01-01"
 },
 "usafacts|aiproductintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "usafacts|aisoftwareengineeringintern": {
-"career page": "2026-12-31",
+"career page": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
 "usafacts|datastorytellingintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "usafacts|graduateresearchanddataanalystintern": {
 "feed:simplify": "2027-01-01"
 },
 "usafacts|graduateresearchdataanalystintern": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "uta|datareportingandanalyticsintern": {
 "career page": "2026-12-29",
@@ -23942,16 +23942,16 @@
 "feed:vansh": "2027-01-01"
 },
 "varda space|cybersecurityinternshipsummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "varda space|flightsoftwareintern": {
 "feed:simplify": "2027-01-01"
 },
 "varda space|flightsoftwareinternshipsummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "varda space|sitereliabilityinternshipsummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "varian|researchinterncomputervisionandroboticsforinterventionalai": {
 "feed:vansh": "2027-01-01"
@@ -24054,7 +24054,7 @@
 "feed:simplify": "2027-01-01"
 },
 "vestmark|cloudengineercoop": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "veterans united home loans|softwareengineerintern": {
 "feed:vansh": "2027-01-01"
