@@ -1,16 +1,16 @@
 {
 "checked": {
-"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:career.mlp.com/mlp.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:careers.qualcomm.com/qualcomm.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:eaton.eightfold.ai/eaton.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-01T10:51:29.585644+00:00",
-"ef:paypal.eightfold.ai/paypal.com": "2027-01-01T10:51:29.585644+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:career.mlp.com/mlp.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:careers.qualcomm.com/qualcomm.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-01T18:46:58.714717+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2027-01-01T18:46:58.714717+00:00",
 "site:microsoft": "2027-01-01T10:51:29.585644+00:00",
 "wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
-"wd:accenture.wd103/AvanadeCareers": "2027-01-01T10:51:29.585644+00:00",
+"wd:accenture.wd103/AvanadeCareers": "2027-01-01T18:46:58.714717+00:00",
 "wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
 "wd:aero.wd5/external": "2026-12-29T09:19:45.232507+00:00",
 "wd:aimco.wd10/AIMCoCareers": "2026-12-29T01:52:25.762785+00:00",
@@ -29,44 +29,54 @@
 "wd:blackrock.wd1/BlackRock_Professional": "2026-12-31T07:07:48.597515+00:00",
 "wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
 "wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
-"wd:capitalone.wd12/Capital_One": "2027-01-01T10:51:29.585644+00:00",
-"wd:cibc.wd3/search": "2026-12-30T03:22:13.400453+00:00",
+"wd:capitalone.wd12/Capital_One": "2027-01-01T18:46:58.714717+00:00",
+"wd:cibc.wd3/campus": "2027-01-01T18:46:58.714717+00:00",
+"wd:cibc.wd3/search": "2027-01-01T18:46:58.714717+00:00",
 "wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:crowdstrike.wd5/crowdstrikecareers": "2026-12-30T11:09:26.408599+00:00",
-"wd:crowe.wd12/external_careers": "2027-01-01T10:51:29.585644+00:00",
+"wd:crowe.wd12/external_careers": "2027-01-01T18:46:58.714717+00:00",
 "wd:disney.wd5/disneycareer": "2026-12-30T18:40:22.896316+00:00",
 "wd:disney.wd5/disneycareerdc": "2026-12-30T18:40:22.896316+00:00",
 "wd:ensemblehp.wd5/ensemblehealthpartnerscareers": "2026-12-31T07:07:48.597515+00:00",
 "wd:equifax.wd5/UR_External": "2026-12-31T07:07:48.597515+00:00",
 "wd:equinix.wd1/External": "2026-12-31T07:07:48.597515+00:00",
-"wd:expedia.wd108/search": "2027-01-01T10:51:29.585644+00:00",
+"wd:expedia.wd108/search": "2027-01-01T18:46:58.714717+00:00",
 "wd:fox.wd1/Domestic": "2026-12-31T07:07:48.597515+00:00",
+"wd:gehc.wd5/GEHC_ExternalSite": "2027-01-01T18:46:58.714717+00:00",
+"wd:generalmotors.wd5/Careers_GM": "2027-01-01T18:46:58.714717+00:00",
 "wd:ghr.wd1/us-emplsv": "2026-12-31T07:07:48.597515+00:00",
 "wd:gilead.wd1/gileadcareers": "2026-12-31T07:07:48.597515+00:00",
+"wd:hp.wd5/externalcareersite": "2027-01-01T18:46:58.714717+00:00",
 "wd:igsenergy.wd1/IGS": "2026-12-31T07:07:48.597515+00:00",
 "wd:intel.wd1/external": "2026-12-31T07:07:48.597515+00:00",
+"wd:jainglobal.wd5/ExternalSite": "2027-01-01T18:46:58.714717+00:00",
+"wd:jci.wd5/JCI": "2027-01-01T18:46:58.714717+00:00",
 "wd:kla.wd1/Search": "2026-12-29T09:19:45.232507+00:00",
 "wd:kla.wd1/UR": "2026-12-31T07:07:48.597515+00:00",
 "wd:kla.wd1/annarbor": "2026-12-31T07:07:48.597515+00:00",
-"wd:kohls.wd504/kohlscareers": "2026-12-31T00:24:00.482637+00:00",
+"wd:kohls.wd504/kohlscareers": "2027-01-01T18:46:58.714717+00:00",
 "wd:marvell.wd1/MarvellCareers2": "2026-12-31T07:07:48.597515+00:00",
-"wd:mutualofomaha.wd108/External": "2027-01-01T10:51:29.585644+00:00",
-"wd:my7elevenhr.wd12/Careers": "2027-01-01T10:51:29.585644+00:00",
-"wd:postman.wd108/careers": "2027-01-01T10:51:29.585644+00:00",
+"wd:mutualofomaha.wd108/External": "2027-01-01T18:46:58.714717+00:00",
+"wd:my7elevenhr.wd12/Careers": "2027-01-01T18:46:58.714717+00:00",
+"wd:postman.wd108/careers": "2027-01-01T18:46:58.714717+00:00",
 "wd:pwc.wd3/Global_Campus_Careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:pwc.wd3/Global_Experienced_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:pwc.wd3/US_Entry_Level_Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2027-01-01T10:51:29.585644+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2027-01-01T10:51:29.585644+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-01T10:51:29.585644+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2027-01-01T18:46:58.714717+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2027-01-01T18:46:58.714717+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-01T18:46:58.714717+00:00",
 "wd:sec.wd3/Samsung_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
-"wd:walmart.wd504/WalmartExternal": "2027-01-01T10:51:29.585644+00:00",
-"wd:zebra.wd501/Zebra_careers": "2027-01-01T02:34:04.299158+00:00"
+"wd:walmart.wd504/WalmartExternal": "2027-01-01T18:46:58.714717+00:00",
+"wd:zebra.wd501/Zebra_careers": "2027-01-01T18:46:58.714717+00:00"
 },
 "failing": {
+"site:microsoft": {
+"since": "2027-01-01T18:46:58.714717+00:00",
+"told": false
+},
 "wd:adobe.wd5/external_experienced": {
 "since": "2026-12-29T17:29:33.756088+00:00",
 "told": true
@@ -101,34 +111,26 @@
 },
 "wd:bah.wd1/Confidential": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:bah.wd1/bah_jobs": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:blackrock.wd1/BlackRock_Early_Careers_Program": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:blackrock.wd1/BlackRock_Professional": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:broadcom.wd1/External_Career": {
 "since": "2026-12-29T17:29:33.756088+00:00",
-"told": true
-},
-"wd:cibc.wd3/campus": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:cibc.wd3/search": {
-"since": "2026-12-30T11:09:26.408599+00:00",
 "told": true
 },
 "wd:cisco.wd5/cisco_careers": {
@@ -153,39 +155,31 @@
 },
 "wd:ensemblehp.wd5/ensemblehealthpartnerscareers": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:equifax.wd5/UR_External": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:equinix.wd1/External": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:fox.wd1/Domestic": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:geaerospace.wd5/ge_externalsite": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
-"wd:gehc.wd5/GEHC_ExternalSite": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:generalmotors.wd5/Careers_GM": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
 "wd:ghr.wd1/us-emplsv": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:gilead.wd1/gileadcareers": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:globalhr.wd5/Private_Posting_No_TMP": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -199,24 +193,12 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
-"wd:hp.wd5/externalcareersite": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
 "wd:igsenergy.wd1/IGS": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:intel.wd1/external": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"wd:jainglobal.wd5/ExternalSite": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
-"wd:jci.wd5/JCI": {
-"since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
 "wd:jci.wd5/JCI_Confidential": {
@@ -233,14 +215,10 @@
 },
 "wd:kla.wd1/UR": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:kla.wd1/annarbor": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
-},
-"wd:kohls.wd504/kohlscareers": {
-"since": "2026-12-31T07:07:48.597515+00:00",
 "told": true
 },
 "wd:liveramp.wd5/LiveRampCareers": {
@@ -253,7 +231,7 @@
 },
 "wd:marvell.wd1/MarvellCareers2": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:mastercard.wd1/Campus": {
 "since": "2026-12-29T01:52:25.762785+00:00",
@@ -317,7 +295,7 @@
 },
 "wd:pwc.wd3/Global_Campus_Careers": {
 "since": "2026-12-31T15:38:56.929857+00:00",
-"told": false
+"told": true
 },
 "wd:pwc.wd3/Global_Experienced_Careers": {
 "since": "2026-12-31T07:07:48.597515+00:00",
@@ -399,20 +377,21 @@
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 },
-"wd:zebra.wd501/Zebra_careers": {
-"since": "2027-01-01T10:51:29.585644+00:00",
-"told": false
-},
 "wd:zillow.wd5/Zillow_Group_External": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
 }
 },
-"others_checked": "2027-01-01T10:51:29.585644+00:00",
+"others_checked": "2027-01-01T18:46:58.714717+00:00",
 "partial": [
 "wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC",
 "wd:asml.wd3/asmlext1",
+"wd:gehc.wd5/GEHC_ExternalSite",
+"wd:generalmotors.wd5/Careers_GM",
+"wd:hp.wd5/externalcareersite",
+"wd:jainglobal.wd5/ExternalSite",
+"wd:jci.wd5/JCI",
 "wd:pwc.wd3/Global_Campus_Careers",
 "wd:pwc.wd3/Global_Experienced_Careers",
 "wd:pwc.wd3/US_Entry_Level_Careers",
@@ -1685,6 +1664,7 @@
 "29a084d4-fdf6-4ef2-b926-16e740b71190",
 "29a143c0-c9f0-47c9-a9d7-fbce82ca89c9",
 "29c0eb17-de6c-4332-addb-c6f0732b0b09",
+"29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
 "29e18478-ec42-4070-b1fd-954f81cf4bd5",
 "29f79682-4a77-4fcf-bd7d-a77d3af1acd7",
 "2a0f7303-8fd6-4e3f-873b-71f6039ed350",
@@ -4774,6 +4754,7 @@
 "778cea1e-13dc-4211-bb6c-74198f9271bf",
 "77cf25ba-f921-4df4-b968-7aee04dc38fa",
 "783d9a12-677a-44f2-a37f-56cac86924f9",
+"7858177a-a2a7-403d-94ea-a805d346cb9b",
 "785d1dc0-452e-4213-9f40-7de3957e798a",
 "7884b364-1d27-4d36-b443-2256cfbad42a",
 "78c0c619-0e5f-4ef0-ab00-f60bbf1b1f3d",
@@ -8562,6 +8543,9 @@
 "wd:centerstone.wd5/centerstonecareers": [],
 "wd:ceritypartners.wd12/ceritypartnerscareers": [],
 "wd:charlottenc.wd12/citgov": [],
+"wd:cibc.wd3/campus": [
+"https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124"
+],
 "wd:cibc.wd3/search": [
 "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1"
 ],
@@ -8643,6 +8627,12 @@
 "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Brussels-Belgium/XMLNAME-2027-Intern--Technology--Media-and-Telecom---Strategic-Communications_JR260897"
 ],
 "wd:fticonsulting.wd108/FTIConsultingCareersPrivate": [],
+"wd:gehc.wd5/GEHC_ExternalSite": [
+"https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Buc/Cybersecurity-Intern---Software-Supply-Chain---Security-Automation---Stagiaire-en-cyberscurit---Scurit-de-la-chane-d-approvisionnement-logicielle-et-automatisation-de-la-scurit_R4051186-1",
+"https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1",
+"https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1"
+],
+"wd:generalmotors.wd5/Careers_GM": [],
 "wd:ghr.wd1/us-emplsv": [],
 "wd:gilead.wd1/gileadcareers": [],
 "wd:giro.wd10/GIRO": [],
@@ -8651,6 +8641,11 @@
 "https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144"
 ],
 "wd:hmhw.wd12/hmh_careers": [],
+"wd:hp.wd5/externalcareersite": [
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522",
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2"
+],
 "wd:hq.wd12/Securian_External": [],
 "wd:huntington.wd12/HNBcareers": [],
 "wd:igsenergy.wd1/IGS": [],
@@ -8667,6 +8662,14 @@
 "https://intel.wd1.myworkdayjobs.com/external/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982"
 ],
 "wd:investquebec.wd10/ext": [],
+"wd:jainglobal.wd5/ExternalSite": [
+"https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
+"https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Management---Vendor-Operations-Intern--Summer-2027_JR100571-1",
+"https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Singapore-Office/AI-Research-Intern--Singapore_JR100475-1"
+],
+"wd:jci.wd5/JCI": [
+"https://jci.wd5.myworkdayjobs.com/JCI/job/Singapore-Singapore-Singapore/Intern--Data-Analytics_WD30266779"
+],
 "wd:keyera.wd10/Keyera_Careers": [],
 "wd:kla.wd1/Search": [
 "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1",
@@ -9107,7 +9110,8 @@
 "feed:simplify": "2027-01-01"
 },
 "adidas|aiautomationengineeringinternsoftwareengineering": {
-"feed:simplify": "2027-01-01"
+"feed:simplify": "2027-01-01",
+"feed:vansh": "2027-01-01"
 },
 "adobe|2027internaiarchitecture": {
 "career page": "2026-12-29"
@@ -12283,7 +12287,7 @@
 "feed:vansh": "2027-01-01"
 },
 "cibc|2027summerinterndatascienceandreporting": {
-"career page": "2026-12-30"
+"career page": "2027-01-01"
 },
 "ciena|softwareengineerinternsummer2027": {
 "feed:simplify": "2027-01-01"
@@ -14157,6 +14161,15 @@
 "ge aerospace|digitalsystemsengineeringintern": {
 "feed:vansh": "2027-01-01"
 },
+"ge healthcare|cybersecurityinternsoftwaresupplychainsecurityautomationstagiaireencyberscuritscuritdelachanedapprovisionnementlogicielleetautomatisationdelascurit": {
+"career page": "2027-01-01"
+},
+"ge healthcare|internshipsoftwareengineer": {
+"career page": "2027-01-01"
+},
+"ge healthcare|internshipsoftwareengineering": {
+"career page": "2027-01-01"
+},
 "gecko robotics|aimachinelearningengineeringintern": {
 "career page": "2027-01-01"
 },
@@ -14970,6 +14983,12 @@
 "hoyoverse|pretraininginfrastructureresearcherintern": {
 "feed:simplify": "2027-01-01"
 },
+"hp|businessintelligencedataanalyticsintern": {
+"career page": "2027-01-01"
+},
+"hp|dataanalyticsautomationintern": {
+"career page": "2027-01-01"
+},
 "hp|enterpriseoperationssoftwareintern": {
 "feed:simplify": "2027-01-01"
 },
@@ -14981,6 +15000,9 @@
 },
 "hp|softwareandengineeringinternimagingandprint": {
 "feed:vansh": "2027-01-01"
+},
+"hp|softwareandengineeringinternrolesimagingandprint": {
+"career page": "2027-01-01"
 },
 "hp|softwareengineeringinternamlplatformsummer2027": {
 "career page": "2027-01-01"
@@ -15725,8 +15747,15 @@
 "feed:simplify": "2027-01-01",
 "feed:vansh": "2027-01-01"
 },
+"jain global|airesearchinternsingapore": {
+"career page": "2027-01-01"
+},
 "jain global|dataengineerintern": {
+"career page": "2027-01-01",
 "feed:simplify": "2027-01-01"
+},
+"jain global|datamanagementvendoroperationsinternsummer2027": {
+"career page": "2027-01-01"
 },
 "jane street|cybersecurityanalystintern": {
 "feed:vansh": "2027-01-01"
@@ -15829,6 +15858,9 @@
 },
 "johns hopkins applied physics laboratory|softwaredevelopmentinternmultimissionplanningdevelopment": {
 "feed:vansh": "2027-01-01"
+},
+"johnson controls|interndataanalytics": {
+"career page": "2027-01-01"
 },
 "johnson controls|softwareengineerintern": {
 "feed:vansh": "2027-01-01"
@@ -21221,7 +21253,7 @@
 "career page": "2027-01-01"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsimstssummer2027": {
-"career page": "2026-12-31"
+"career page": "2027-01-01"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsummer2027eda": {
 "career page": "2027-01-01"
@@ -22276,6 +22308,9 @@
 "the church of jesus christ of latter day saints|datascientistintern": {
 "feed:simplify": "2027-01-01",
 "feed:vansh": "2027-01-01"
+},
+"the church of jesus christ of latter day saints|softwareengineertechnicalintern": {
+"feed:simplify": "2027-01-01"
 },
 "the clearing house|dataaiintern": {
 "feed:simplify": "2027-01-01",
@@ -24183,28 +24218,28 @@
 "feed:vansh": "2027-01-01"
 },
 "walmart|r2690844usacorporateinternmarketstrategydatascienceintern": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|seniordatascientistintern": {
 "feed:simplify": "2027-01-01"
 },
 "walmart|summer2027corporateinterndatasciencedataanalyticslastmiledelivery": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|summer2027corporateinternlastmiledeliverydatascienceintern": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|summer2027corporateinternplatformstabilitydefectpreventionlastmiledelivery": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|summer2027interndatascienceiii": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|summer2027interninternsrdatascience": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walmart|usasummer2027corporateinternlastmiledeliverydatascienceintern": {
-"career page": "2026-12-29"
+"career page": "2027-01-01"
 },
 "walrus|fullstackdeveloperintern": {
 "feed:vansh": "2027-01-01"
