@@ -1,14 +1,14 @@
 {
 "checked": {
-"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:career.mlp.com/mlp.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:careers.qualcomm.com/qualcomm.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:eaton.eightfold.ai/eaton.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:explore.jobs.netflix.net/netflix.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-02T07:38:56.766255+00:00",
-"ef:paypal.eightfold.ai/paypal.com": "2027-01-02T07:38:56.766255+00:00",
-"site:microsoft": "2027-01-02T07:38:56.766255+00:00",
+"ef:bostonscientific.eightfold.ai/bostonscientific.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:career.mlp.com/mlp.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:careers.qualcomm.com/qualcomm.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:eaton.eightfold.ai/eaton.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:explore.jobs.netflix.net/netflix.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:johndeere.eightfold.ai/johndeere.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:morganstanley.eightfold.ai/morganstanley.com": "2027-01-02T15:14:31.109162+00:00",
+"ef:paypal.eightfold.ai/paypal.com": "2027-01-02T15:14:31.109162+00:00",
+"site:microsoft": "2027-01-02T15:14:31.109162+00:00",
 "wd:accenture.wd103/AccentureCareers": "2026-12-29T09:19:45.232507+00:00",
 "wd:accenture.wd103/AvanadeCareers": "2027-01-01T18:46:58.714717+00:00",
 "wd:adobe.wd5/external_experienced": "2026-12-29T09:19:45.232507+00:00",
@@ -29,19 +29,19 @@
 "wd:blackrock.wd1/BlackRock_Professional": "2026-12-31T07:07:48.597515+00:00",
 "wd:bloomberg.wd1/Bloombergindustrygroup_External_Career_Site": "2026-12-31T07:07:48.597515+00:00",
 "wd:broadcom.wd1/External_Career": "2026-12-29T09:19:45.232507+00:00",
-"wd:capitalone.wd12/Capital_One": "2027-01-02T07:38:56.766255+00:00",
+"wd:capitalone.wd12/Capital_One": "2027-01-02T15:14:31.109162+00:00",
 "wd:cibc.wd3/campus": "2027-01-01T18:46:58.714717+00:00",
 "wd:cibc.wd3/search": "2027-01-01T18:46:58.714717+00:00",
 "wd:cisco.wd5/cisco_careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:cohesity.wd5/Cohesity_Careers": "2026-12-29T09:19:45.232507+00:00",
 "wd:crowdstrike.wd5/crowdstrikecareers": "2026-12-30T11:09:26.408599+00:00",
-"wd:crowe.wd12/external_careers": "2027-01-02T07:38:56.766255+00:00",
+"wd:crowe.wd12/external_careers": "2027-01-02T15:14:31.109162+00:00",
 "wd:disney.wd5/disneycareer": "2026-12-30T18:40:22.896316+00:00",
 "wd:disney.wd5/disneycareerdc": "2026-12-30T18:40:22.896316+00:00",
 "wd:ensemblehp.wd5/ensemblehealthpartnerscareers": "2026-12-31T07:07:48.597515+00:00",
 "wd:equifax.wd5/UR_External": "2026-12-31T07:07:48.597515+00:00",
 "wd:equinix.wd1/External": "2026-12-31T07:07:48.597515+00:00",
-"wd:expedia.wd108/search": "2027-01-02T07:38:56.766255+00:00",
+"wd:expedia.wd108/search": "2027-01-02T15:14:31.109162+00:00",
 "wd:fox.wd1/Domestic": "2026-12-31T07:07:48.597515+00:00",
 "wd:geaerospace.wd5/ge_externalsite": "2027-01-02T00:32:51.579681+00:00",
 "wd:gehc.wd5/GEHC_ExternalSite": "2027-01-01T18:46:58.714717+00:00",
@@ -59,22 +59,27 @@
 "wd:kohls.wd504/kohlscareers": "2027-01-02T00:32:51.579681+00:00",
 "wd:marvell.wd1/MarvellCareers": "2027-01-02T07:38:56.766255+00:00",
 "wd:marvell.wd1/MarvellCareers2": "2026-12-31T07:07:48.597515+00:00",
-"wd:mutualofomaha.wd108/External": "2027-01-02T07:38:56.766255+00:00",
-"wd:my7elevenhr.wd12/Careers": "2027-01-02T07:38:56.766255+00:00",
-"wd:postman.wd108/careers": "2027-01-02T07:38:56.766255+00:00",
+"wd:mastercard.wd1/Campus": "2027-01-02T15:14:31.109162+00:00",
+"wd:mutualofomaha.wd108/External": "2027-01-02T15:14:31.109162+00:00",
+"wd:my7elevenhr.wd12/Careers": "2027-01-02T15:14:31.109162+00:00",
+"wd:postman.wd108/careers": "2027-01-02T15:14:31.109162+00:00",
 "wd:pwc.wd3/Global_Campus_Careers": "2026-12-31T07:07:48.597515+00:00",
 "wd:pwc.wd3/Global_Experienced_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:pwc.wd3/US_Entry_Level_Careers": "2026-12-31T00:24:00.482637+00:00",
-"wd:salesforce.wd12/External_Career_Site": "2027-01-02T07:38:56.766255+00:00",
-"wd:salesforce.wd12/Futureforce_Internships": "2027-01-02T07:38:56.766255+00:00",
-"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-02T07:38:56.766255+00:00",
+"wd:salesforce.wd12/External_Career_Site": "2027-01-02T15:14:31.109162+00:00",
+"wd:salesforce.wd12/Futureforce_Internships": "2027-01-02T15:14:31.109162+00:00",
+"wd:salesforce.wd12/Futureforce_NewGradRoles": "2027-01-02T15:14:31.109162+00:00",
 "wd:sec.wd3/Samsung_Careers": "2026-12-31T00:24:00.482637+00:00",
 "wd:standoutforgood.wd12/StandOutForGood": "2026-12-29T01:52:25.762785+00:00",
 "wd:upbound.wd501/Acima": "2026-12-29T01:52:25.762785+00:00",
 "wd:walmart.wd504/WalmartExternal": "2027-01-01T18:46:58.714717+00:00",
-"wd:zebra.wd501/Zebra_careers": "2027-01-02T07:38:56.766255+00:00"
+"wd:zebra.wd501/Zebra_careers": "2027-01-02T15:14:31.109162+00:00"
 },
 "failing": {
+"lv:palantir": {
+"since": "2027-01-02T15:14:31.109162+00:00",
+"told": false
+},
 "wd:accenture.wd103/AvanadeCareers": {
 "since": "2027-01-02T00:32:51.579681+00:00",
 "told": false
@@ -267,10 +272,6 @@
 "since": "2026-12-31T15:38:56.929857+00:00",
 "told": true
 },
-"wd:mastercard.wd1/Campus": {
-"since": "2026-12-29T01:52:25.762785+00:00",
-"told": true
-},
 "wd:mastercard.wd1/CorporateCareers": {
 "since": "2026-12-29T01:52:25.762785+00:00",
 "told": true
@@ -420,7 +421,7 @@
 "told": true
 }
 },
-"others_checked": "2027-01-02T07:38:56.766255+00:00",
+"others_checked": "2027-01-02T15:14:31.109162+00:00",
 "partial": [
 "wd:accenture.wd103/AccentureCareers",
 "wd:arrow.wd1/AC",
@@ -1231,9 +1232,11 @@
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532161",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/532219",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532559",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532917",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/533743",
 "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534145"
 ],
 "az:amazon": [
@@ -3216,6 +3219,7 @@
 "c24eb3ab-4dba-42b0-b8d2-881591695d98",
 "c25d28e1-efc5-48f1-a32a-2301221e190c",
 "c267ac77-cf36-46c9-8ade-0c7e564d152e",
+"c2785b3c-760f-4e24-a3bc-e7dc1a90638f",
 "c29d50be-dd12-4b90-8c79-29f69406e007",
 "c2b1b1ff-27fa-48bb-909f-52cf19e69b16",
 "c2b2c451-d750-4afe-a76b-18cec45fff86",
@@ -8794,6 +8798,7 @@
 "wd:maryfreebed.wd12/mfb": [
 "https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/IT-Intern---Summer-2027_JB103360"
 ],
+"wd:mastercard.wd1/Campus": [],
 "wd:menasha.wd12/menashacorp": [],
 "wd:monolithicpower.wd12/MPS_Careers": [
 "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Barcelona-Spain/Software-Engineer-Intern_R-1786",
@@ -21261,6 +21266,9 @@
 "feed:simplify": "2027-01-02",
 "feed:vansh": "2027-01-02"
 },
+"siemens|softwaredevelopmentintern": {
+"career page": "2027-01-02"
+},
 "siemens|softwaredevelopmentinterneda": {
 "feed:simplify": "2027-01-02",
 "feed:vansh": "2027-01-02"
@@ -21322,7 +21330,7 @@
 "career page": "2027-01-02"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsummer2027eda": {
-"career page": "2027-01-01"
+"career page": "2027-01-02"
 },
 "siemens|strategicstudentprogramsoftwaredevelopmentinternsummer2027edahav": {
 "career page": "2026-12-31"
@@ -21335,6 +21343,9 @@
 },
 "siemens|systemengineeringintern": {
 "career page": "2026-12-30"
+},
+"siemens|systemengineeringintern2": {
+"career page": "2027-01-02"
 },
 "siemens|systemsimulationandaidrivendesignengineerintern": {
 "feed:simplify": "2027-01-02"
